@@ -1,0 +1,34 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 30px;
+}
+
+.item .a{
+    display: none;
+    padding: 8px;
+    border-left: 2px solid #ddd;
+}
+
+.item.open .a{
+    display: block;
+}
+
+.noti-root{
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+    background: #fff;
+    border-left: 4px solid #4caf50;
+}
+
+.noti.success{
+    background: #e6ffed;
+    border: 1px solid #b7f0c4;
+}
+
+.noti.error{
+    background: red;
+    border: 1px solid rgb(173, 107, 107);
+    color: white;
+}

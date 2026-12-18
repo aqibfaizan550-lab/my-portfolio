@@ -1,0 +1,17 @@
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin transition($time: .3s) {
+  transition: all $time ease-in-out;
+}
+
+@mixin shadow-soft {
+  box-shadow: 0 20px 40px rgba(79, 70, 229, 0.12);
+}
+
+@mixin radius($r: 16px) {
+  border-radius: $r;
+}

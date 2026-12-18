@@ -1,0 +1,88 @@
+11-03-26 [error]: 500 - internal server error - undefined - undefined - undefined
+11-03-26 [error]: 500 - internal server error - undefined - undefined - undefined
+11-03-26 [error]: 500 - internal server error - undefined - undefined - undefined
+11-03-26 [error]: 500 - internal server error - undefined - undefined - undefined
+11-03-26 [error]: 500 - internal server error - undefined - undefined - undefined
+11-03-26 [error]: 401 - you are not logged in please login again - /api/orders - GET - ::1
+11-03-26 [error]: 500 - Operation `products.find()` buffering timed out after 10000ms - /api/products - GET - ::1
+11-03-26 [error]: 500 - Operation `products.find()` buffering timed out after 10000ms - /api/products - GET - ::1
+11-03-26 [error]: 500 - Operation `products.find()` buffering timed out after 10000ms - /api/products - GET - ::1
+11-03-26 [error]: 500 - Operation `products.find()` buffering timed out after 10000ms - /api/products - GET - ::1
+11-03-26 [error]: 500 - Operation `products.find()` buffering timed out after 10000ms - /api/products - GET - ::1
+11-03-26 [error]: 500 - Operation `products.find()` buffering timed out after 10000ms - /api/products - GET - ::1
+11-03-26 [error]: 500 - Operation `products.find()` buffering timed out after 10000ms - /api/products - GET - ::1
+11-04-26 [error]: 401 - you are not logged in please login again - /api/orders - GET - ::1
+11-05-26 [error]: 500 - Converting circular structure to JSON
+    --> starting at object with constructor 'MongoClient'
+    |     property 's' -> object with constructor 'Object'
+    |     property 'sessionPool' -> object with constructor 'ServerSessionPool'
+    --- property 'client' closes the circle - /api/contact - GET - ::1
+11-05-26 [error]: 500 - Converting circular structure to JSON
+    --> starting at object with constructor 'MongoClient'
+    |     property 's' -> object with constructor 'Object'
+    |     property 'sessionPool' -> object with constructor 'ServerSessionPool'
+    --- property 'client' closes the circle - /api/contact - GET - ::1
+11-06-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-06-26 [error]: 400 - Yeh email pehle se registered hai! - /api/auth/register - POST - ::1
+11-06-26 [error]: 400 - Yeh email pehle se registered hai! - /api/auth/register - POST - ::1
+11-06-26 [error]: 400 - Yeh email pehle se registered hai! - /api/auth/register - POST - ::1
+11-06-26 [error]: 400 - Yeh email pehle se registered hai! - /api/auth/register - POST - ::1
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - POST - ::1
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [error]: MongoDB connection error: Socket 'connect' timed out after 32816ms (connectTimeoutMS: 30000)
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-08-26 [error]: 500 - Category.category is not a function - /api/categories - POST - ::1
+11-08-26 [error]: 500 - Category.category is not a function - /api/categories - POST - ::1
+11-08-26 [error]: 500 - Category validation failed: slug: Path `slug` is required. - /api/categories - POST - ::1
+11-08-26 [error]: 500 - res.sattus is not a function - /api/categories - POST - ::1
+11-08-26 [error]: 500 - E11000 duplicate key error collection: astore.categories index: name_1 dup key: { name: "Transport" } - /api/categories - POST - ::1
+11-08-26 [error]: 500 - res.sattus is not a function - /api/categories - POST - ::1
+11-08-26 [error]: 500 - E11000 duplicate key error collection: astore.categories index: name_1 dup key: { name: "Viechels" } - /api/categories - POST - ::1
+11-08-26 [error]: 500 - Brand validation failed: slug: slug is required - /api/brands - POST - ::1
+11-09-26 [error]: 500 - Cannot populate path `items.products` because it is not in your schema. Set the `strictPopulate` option to false to override. - /api/admin/orders - GET - ::1
+11-09-26 [error]: 500 - Cannot populate path `items.products` because it is not in your schema. Set the `strictPopulate` option to false to override. - /api/admin/orders - GET - ::1
+11-09-26 [error]: 500 - Order validation failed: shippingAddress.country: Path `shippingAddress.country` is required., shippingAddress.postalCode: Path `shippingAddress.postalCode` is required., shippingAddress.city: Path `shippingAddress.city` is required., shippingAddress.address: Path `shippingAddress.address` is required., user: Path `user` is required. - /api/orders/6adcee05372e7ea93c65f05d/status - PUT - ::1
+11-09-26 [error]: 500 - Order validation failed: shippingAddress.country: Path `shippingAddress.country` is required., shippingAddress.postalCode: Path `shippingAddress.postalCode` is required., shippingAddress.city: Path `shippingAddress.city` is required., shippingAddress.address: Path `shippingAddress.address` is required., user: Path `user` is required. - /api/orders/6adcee05372e7ea93c65f05d/status - PUT - ::1
+11-09-26 [error]: 500 - Order validation failed: orderStatus: `Completed` is not a valid enum value for path `orderStatus`. - /api/orders/6af0e112714264ea91bea1d5/status - PUT - ::1
+11-09-26 [error]: 500 - Order validation failed: shippingAddress.country: Path `shippingAddress.country` is required., shippingAddress.postalCode: Path `shippingAddress.postalCode` is required., shippingAddress.city: Path `shippingAddress.city` is required., shippingAddress.address: Path `shippingAddress.address` is required., user: Path `user` is required. - /api/orders/6adcee05372e7ea93c65f05d/status - PUT - ::1
+11-09-26 [error]: 500 - Cannot populate path `items.products` because it is not in your schema. Set the `strictPopulate` option to false to override. - /api/admin/orders - GET - ::1
+11-09-26 [error]: 500 - Cannot populate path `items.products` because it is not in your schema. Set the `strictPopulate` option to false to override. - /api/admin/orders - GET - ::1

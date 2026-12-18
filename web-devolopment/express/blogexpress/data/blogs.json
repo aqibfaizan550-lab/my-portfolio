@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Learn JavaScript",
+    "slug": "learn-javascript",
+    "content": "JavaScript is a programming language used to create dynamic and interactive websites.",
+    "author": "Aqib",
+    "date": "2026-12-14"
+  },
+  {
+    "id": 2,
+    "title": "Learn Express.js",
+    "slug": "learn-express-js",
+    "content": "Express.js is a Node.js framework used to build web applications and APIs.",
+    "author": "Aqib",
+    "date": "2026-12-14"
+  },
+  {
+    "id": 3,
+    "title": "Learn Node.js",
+    "slug": "learn-node-js",
+    "content": "Node.js allows developers to execute JavaScript outside the browser.",
+    "author": "Aqib",
+    "date": "2026-12-14"
+  }
+]

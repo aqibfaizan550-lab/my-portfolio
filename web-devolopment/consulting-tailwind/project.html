@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project | Consulting</title>
+    <link rel="stylesheet" href="src/input.css">
+    <link rel="stylesheet" href="dist/output.css">
+</head>
+<body class="bg-white">
+
+    <!-- Header -->
+    <header>
+        <!-- Top Header -->
+        <div id="inner-header" class="bg-[#161616] h-[124px]">
+            <div class="max-w-[940px] mx-auto flex justify-between items-center h-full px-4">
+                <div class="logo">
+                    <img src="images/logo.jpg" alt="consulting logo">
+                </div>
+                <div class="searcharea">
+                    <input type="text" placeholder="search ..." class="bg-white py-1 px-8 outline-none">
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation Bar -->
+        <nav class="bg-gradient-to-b from-[#39b8d6] to-[#1a9fc7] h-[70px] border-t-2 border-[#66cfe4] border-b-4 border-sky-800">
+            <div class="max-w-[940px] mx-auto h-full px-4">
+                <ul class="flex items-stretch h-full">
+                    <li class="relative flex-1 flex items-center justify-center hover:bg-black rounded-tl-[5px] rounded-br-[5px] rounded-tr-[50px] rounded-bl-[50px] transition-all duration-300 group">
+                        <a href="index.html" class="w-full text-center uppercase text-white font-bold text-[18px] text-[shadow:_1px_1px_0_#1481b1] no-underline py-5">Home</a>
+                        <span class="absolute right-0 top-0 bottom-0 my-auto h-full w-[1px] bg-gradient-to-b from-transparent via-white/50 to-transparent group-hover:hidden"></span>
+                    </li>
+                    <li class="relative flex-1 flex items-center justify-center hover:bg-black rounded-tl-[5px] rounded-br-[5px] rounded-tr-[50px] rounded-bl-[50px] transition-all duration-300 group">
+                        <a href="company.html" class="w-full text-center uppercase text-white font-bold text-[18px] text-[shadow:_1px_1px_0_#1481b1] no-underline py-5">Our Company</a>
+                        <span class="absolute right-0 top-0 bottom-0 my-auto h-full w-[1px] bg-gradient-to-b from-transparent via-white/50 to-transparent group-hover:hidden"></span>
+                    </li>
+                    <li class="relative flex-1 flex items-center justify-center hover:bg-black rounded-tl-[5px] rounded-br-[5px] rounded-tr-[50px] rounded-bl-[50px] transition-all duration-300 group">
+                        <a href="services.html" class="w-full text-center uppercase text-white font-bold text-[18px] text-[shadow:_1px_1px_0_#1481b1] no-underline py-5">Services</a>
+                        <span class="absolute right-0 top-0 bottom-0 my-auto h-full w-[1px] bg-gradient-to-b from-transparent via-white/50 to-transparent group-hover:hidden"></span>
+                    </li>
+                    <li class="relative flex-1 flex items-center justify-center hover:bg-black rounded-tl-[5px] rounded-br-[5px] rounded-tr-[50px] rounded-bl-[50px] transition-all duration-300 group">
+                        <a href="project.html" class="w-full text-center uppercase text-white font-bold text-[18px] text-[shadow:_1px_1px_0_#1481b1] no-underline py-5">Project</a>
+                        <span class="absolute right-0 top-0 bottom-0 my-auto h-full w-[1px] bg-gradient-to-b from-transparent via-white/50 to-transparent group-hover:hidden"></span>
+                    </li>
+                    <li class="relative flex-1 flex items-center justify-center hover:bg-black rounded-tl-[5px] rounded-br-[5px] rounded-tr-[50px] rounded-bl-[50px] transition-all duration-300 group">
+                        <a href="contact.html" class="w-full text-center uppercase text-white font-bold text-[18px] text-[shadow:_1px_1px_0_#1481b1] no-underline py-5">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <div id="divider-1" class="border-b-[20px] border-sky-700"></div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-20 -mt-6 max-w-5xl">
+        <h1 class="text-2xl font-semibold mt-2 mb-8">Our Latest Projects</h1>
+        <div class="mt-3">
+            <!-- Parent Container (12 Columns) -->
+            <div class="grid grid-cols-12 gap-6">
+                
+                <!-- Project 1 (Har Card 4 Columns ki width lega) -->
+                <div class="col-span-4">
+                    <div>
+                        <h2 class="text-sky-600 italic text-xl whitespace-nowrap uppercase mb-2">Project 1</h2>
+                        <!-- w-full class se image poori width legi -->
+                        <img src="images/project-1.jpg" alt="Project 1" class="w-full h-auto rounded shadow-2xl">
+                    </div>
+
+                    <div class="mt-6">
+                        <h2 class="text-sky-600 italic text-xl whitespace-nowrap uppercase mb-2">Project 2</h2>
+                        <!-- w-full class se image poori width legi -->
+                        <img src="images/project-2.jpg" alt="Project 1" class="w-full h-auto rounded shadow-2xl">
+                    </div>
+                </div>
+
+                <!-- Project 2 (Optional) -->
+                <div class="col-span-4">
+                    <div>
+                        <h2 class="text-sky-600 italic text-xl whitespace-nowrap uppercase mb-2">Project 3</h2>
+                        <!-- w-full class se image poori width legi -->
+                        <img src="images/project-3.jpg" alt="Project 1" class="w-full h-auto rounded shadow-2xl">
+                    </div>
+
+                    <div class="mt-6">
+                        <h2 class="text-sky-600 italic text-xl whitespace-nowrap uppercase mb-2">Project 4</h2>
+                        <!-- w-full class se image poori width legi -->
+                        <img src="images/project-4.jpg" alt="Project 1" class="w-full h-auto rounded shadow-2xl">
+                    </div>
+                </div>
+
+                <!-- Project 3 (Optional) -->
+                <div class="col-span-4">
+                    <div>
+                        <h2 class="text-sky-600 italic text-xl whitespace-nowrap uppercase mb-2">Project 5</h2>
+                        <!-- w-full class se image poori width legi -->
+                        <img src="images/project-5.jpg" alt="Project 1" class="w-full h-auto rounded shadow-2xl">
+                    </div>
+
+                    <div class="mt-6">
+                        <h2 class="text-sky-600 italic text-xl whitespace-nowrap uppercase mb-2">Project 6</h2>
+                        <!-- w-full class se image poori width legi -->
+                        <img src="images/project-6.jpg" alt="Project 1" class="w-full h-auto rounded shadow-2xl">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 px-4">
+        <div class="max-w-[940px] mx-auto flex flex-col md:flex-row justify-between gap-10">
+            
+            <!-- Left: Contact Form -->
+            <div class="w-full md:w-7/12">
+                <h2 class="text-white text-2xl font-semibold italic mb-4">Contact Forms</h2>
+                <form class="flex flex-col gap-3">
+                    <input type="email" class="bg-white p-2 text-sm outline-none w-full" placeholder="Email...">
+                    <input type="text" class="bg-white p-2 text-sm outline-none w-full" placeholder="Subject...">
+                    <textarea class="bg-white p-2 text-sm outline-none w-full h-32" placeholder="Message.."></textarea>
+                </form>
+            </div>
+
+            <!-- Right: Link To Us -->
+            <div class="w-full md:w-4/12">
+                <h2 class="text-white text-2xl font-semibold italic mb-4">Link To US:</h2>
+                <div class="grid grid-cols-2 gap-3">
+                    <div class="flex gap-3 items-center">
+                        <img src="images/fb-icon.jpg" alt="Facebook">
+                        <h3 class="text-gray-400 italic text-lg">Facebook</h3>
+                    </div>
+                    <div class="flex gap-3 items-center">
+                        <img src="images/picassa-icon.jpg" alt="Picassa">
+                        <h3 class="text-gray-400 italic text-lg">Picassa</h3>
+                    </div>
+                    <div class="flex gap-3 items-center">
+                        <img src="images/youtube-icon.jpg" alt="YouTube">
+                        <h3 class="text-gray-400 italic text-lg">YouTube</h3>
+                    </div>
+                    <div class="flex gap-3 items-center">
+                        <img src="images/twitter-icon.jpg" alt="Twitter">
+                        <h3 class="text-gray-400 italic text-lg">Twitter</h3>
+                    </div>
+                </div>
+
+                <div class="h-[1px] w-full bg-gradient-to-r from-transparent via-gray-600 to-transparent my-6"></div>
+                <p class="text-gray-500 text-xs">
+                    © All Right Reserved 2025 <br>
+                    Developed by students of <span class="text-sky-500 hover:underline">Al-Fateem Academy</span>
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

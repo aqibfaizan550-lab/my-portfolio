@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Consulting</title>
+    <link rel="stylesheet" href="src/input.css">
+    <link rel="stylesheet" href="dist/output.css">
+</head>
+<body class="bg-white">
+
+    <!-- Header -->
+    <header>
+        <!-- Top Header -->
+        <div id="inner-header" class="bg-[#161616] h-[124px]">
+            <div class="max-w-[940px] mx-auto flex justify-between items-center h-full px-4">
+                <div class="logo">
+                    <img src="images/logo.jpg" alt="consulting logo">
+                </div>
+                <div class="searcharea">
+                    <input type="text" placeholder="search ..." class="bg-white py-1 px-8 outline-none">
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation Bar -->
+        <nav class="bg-gradient-to-b from-[#39b8d6] to-[#1a9fc7] h-[70px] border-t-2 border-[#66cfe4] border-b-4 border-sky-800">
+            <div class="max-w-[940px] mx-auto h-full px-4">
+                <ul class="flex items-stretch h-full">
+                    <li class="relative flex-1 flex items-center justify-center hover:bg-black rounded-tl-[5px] rounded-br-[5px] rounded-tr-[50px] rounded-bl-[50px] transition-all duration-300 group">
+                        <a href="index.html" class="w-full text-center uppercase text-white font-bold text-[18px] text-[shadow:_1px_1px_0_#1481b1] no-underline py-5">Home</a>
+                        <span class="absolute right-0 top-0 bottom-0 my-auto h-full w-[1px] bg-gradient-to-b from-transparent via-white/50 to-transparent group-hover:hidden"></span>
+                    </li>
+                    <li class="relative flex-1 flex items-center justify-center hover:bg-black rounded-tl-[5px] rounded-br-[5px] rounded-tr-[50px] rounded-bl-[50px] transition-all duration-300 group">
+                        <a href="company.html" class="w-full text-center uppercase text-white font-bold text-[18px] text-[shadow:_1px_1px_0_#1481b1] no-underline py-5">Our Company</a>
+                        <span class="absolute right-0 top-0 bottom-0 my-auto h-full w-[1px] bg-gradient-to-b from-transparent via-white/50 to-transparent group-hover:hidden"></span>
+                    </li>
+                    <li class="relative flex-1 flex items-center justify-center hover:bg-black rounded-tl-[5px] rounded-br-[5px] rounded-tr-[50px] rounded-bl-[50px] transition-all duration-300 group">
+                        <a href="services.html" class="w-full text-center uppercase text-white font-bold text-[18px] text-[shadow:_1px_1px_0_#1481b1] no-underline py-5">Services</a>
+                        <span class="absolute right-0 top-0 bottom-0 my-auto h-full w-[1px] bg-gradient-to-b from-transparent via-white/50 to-transparent group-hover:hidden"></span>
+                    </li>
+                    <li class="relative flex-1 flex items-center justify-center hover:bg-black rounded-tl-[5px] rounded-br-[5px] rounded-tr-[50px] rounded-bl-[50px] transition-all duration-300 group">
+                        <a href="project.html" class="w-full text-center uppercase text-white font-bold text-[18px] text-[shadow:_1px_1px_0_#1481b1] no-underline py-5">Project</a>
+                        <span class="absolute right-0 top-0 bottom-0 my-auto h-full w-[1px] bg-gradient-to-b from-transparent via-white/50 to-transparent group-hover:hidden"></span>
+                    </li>
+                    <li class="relative flex-1 flex items-center justify-center hover:bg-black rounded-tl-[5px] rounded-br-[5px] rounded-tr-[50px] rounded-bl-[50px] transition-all duration-300 group">
+                        <a href="contact.html" class="w-full text-center uppercase text-white font-bold text-[18px] text-[shadow:_1px_1px_0_#1481b1] no-underline py-5">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <div id="divider-1" class="border-b-[20px] border-sky-700"></div>
+    </header>
+    <!--header end here-->
+
+    <!--main content start here-->
+    <main class="max-w-[940px] mx-auto px-4 py-10">
+        <div class="flex flex-col md:flex-row justify-between gap-8">
+            
+            <!-- Left Side: Contact Form -->
+            <div class="w-full md:w-[500px]">
+                <h2 class="text-black font-semibold italic text-3xl mb-6">Contact Form</h2>
+                
+                <form class="space-y-3">
+                    <!-- Name Row -->
+                    <div class="flex items-center gap-3">
+                        <label class="w-20 text-black font-medium">Name:</label>
+                        <input type="text" class="border border-gray-300 w-full px-2 py-1 outline-none focus:border-sky-500">
+                    </div>
+
+                    <!-- Email Row -->
+                    <div class="flex items-center gap-3">
+                        <label class="w-20 text-black font-medium">Email:</label>
+                        <input type="email" class="border border-gray-300 w-full px-2 py-1 outline-none focus:border-sky-500">
+                    </div>
+
+                    <!-- Message Row -->
+                    <div class="flex items-start gap-3">
+                        <label class="w-20 text-black font-medium pt-1">Message:</label>
+                        <textarea class="border border-gray-300 w-full h-[300px] p-2 outline-none focus:border-sky-500 resize-none"></textarea>
+                    </div>
+
+                    <!-- Buttons Row -->
+                    <div class="flex justify-end gap-2 pt-1">
+                        <button type="reset" class="bg-gray-400 px-3 py-1 text-white hover:bg-gray-500 text-sm">clear</button>
+                        <button type="submit" class="bg-sky-600 px-3 py-1 text-white hover:bg-sky-700 text-sm">send</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Right Side: Google Map -->
+            <div class="w-full md:w-[350px] pt-12">
+                <div class="border border-gray-300 p-1 bg-white shadow-sm">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3620.404355527708!2d66.99895027487959!3d24.85003564567562!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e01777bd7b3%3A0x894b5cdbd0d13dc3!2sAl-Fateem%20Academy%20-%20Web%20Development%20Course%20Training%20Institute!5e0!3m2!1sen!2s!4v1759501751939!5m2!1sen!2s" 
+                        class="w-full h-[250px]" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                    <div class="bg-black text-white p-6 font-sans">
+                        <!-- Address Header -->
+                        <h2 class="text-xl font-bold mb-1">Pakistan</h2>
+                        <p class="text-gray-300 text-sm mb-6">
+                            Off#91, Falak corporate City, Bolton Market.
+                        </p>
+
+                        <!-- Contact Details Grid / List -->
+                        <div class="space-y-3 text-sm">
+                            <div class="flex items-center gap-4">
+                            <span class="w-24 text-gray-400">Freephone:</span>
+                            <span class="text-gray-200">+92 98765432</span>
+                            </div>
+
+                            <div class="flex items-center gap-4">
+                            <span class="w-24 text-gray-400">Telephone:</span>
+                            <span class="text-gray-200">+92 09876543</span>
+                            </div>
+
+                            <div class="flex items-center gap-4">
+                            <span class="w-24 text-gray-400">Fax:</span>
+                            <span class="text-gray-200">+92 23456789</span>
+                            </div>
+
+                            <div class="flex items-center gap-4">
+                            <span class="w-24 text-gray-400">Email:</span>
+                            <a href="mailto:aqibfaizan550@gmail.com" class="text-cyan-400 hover:underline">
+                                aqibfaizan550@gmail.com
+                            </a>
+                            </div>
+                        </div>
+                        </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    <!--main content end here-->
+
+    <!--footer start here-->
+    <footer class="bg-black py-12 px-4">
+        <div class="max-w-[940px] mx-auto flex flex-col md:flex-row justify-between gap-10">
+            
+            <!-- Left: Contact Form -->
+            <div class="w-full md:w-7/12">
+                <h2 class="text-white text-2xl font-semibold italic mb-4">Contact Forms</h2>
+                <form class="flex flex-col gap-3">
+                    <input type="email" class="bg-white p-2 text-sm outline-none w-full" placeholder="Email...">
+                    <input type="text" class="bg-white p-2 text-sm outline-none w-full" placeholder="Subject...">
+                    <textarea class="bg-white p-2 text-sm outline-none w-full h-32" placeholder="Message.."></textarea>
+                </form>
+            </div>
+
+            <!-- Right: Link To Us -->
+            <div class="w-full md:w-4/12">
+                <h2 class="text-white text-2xl font-semibold italic mb-4">Link To US:</h2>
+                <div class="grid grid-cols-2 gap-3">
+                    <div class="flex gap-3 items-center">
+                        <img src="images/fb-icon.jpg" alt="Facebook">
+                        <h3 class="text-gray-400 italic text-lg">Facebook</h3>
+                    </div>
+                    <div class="flex gap-3 items-center">
+                        <img src="images/picassa-icon.jpg" alt="Picassa">
+                        <h3 class="text-gray-400 italic text-lg">Picassa</h3>
+                    </div>
+                    <div class="flex gap-3 items-center">
+                        <img src="images/youtube-icon.jpg" alt="YouTube">
+                        <h3 class="text-gray-400 italic text-lg">YouTube</h3>
+                    </div>
+                    <div class="flex gap-3 items-center">
+                        <img src="images/twitter-icon.jpg" alt="Twitter">
+                        <h3 class="text-gray-400 italic text-lg">Twitter</h3>
+                    </div>
+                </div>
+
+                <div class="h-[1px] w-full bg-gradient-to-r from-transparent via-gray-600 to-transparent my-6"></div>
+                <p class="text-gray-500 text-xs">
+                    © All Right Reserved 2025 <br>
+                    Developed by students of <span class="text-sky-500 hover:underline">Al-Fateem Academy</span>
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

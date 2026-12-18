@@ -1,0 +1,2 @@
+﻿<?php include "guard.php"; ?>
+<?php require '../dbc.php';  $id = $_POST['id']; $title = mysqli_real_escape_string($connection, $_POST['title']); $paragraph = mysqli_real_escape_string($connection, $_POST['paragraph']);  $query = "UPDATE header_content SET title='$title', paragraph='$paragraph' WHERE id=$id";  if(mysqli_query($connection, $query)){     header("Location:header_settings.php"); } else {     echo "Error: " . mysqli_error($connection); } ?>

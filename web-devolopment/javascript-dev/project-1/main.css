@@ -1,0 +1,31 @@
+:root {
+    --bg: #fff;
+    --fg: #111;
+}
+
+[data-theme='night'] {
+    --bg: #0d1220;
+    --fg: #e6eef8;
+}
+
+[data-theme='day'] {
+    --bg: #f5f9ff;
+    --fg: #0a1a2b;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 40px;
+}
+
+.container {
+    width: 600px;
+    margin: 0 auto;
+}
+
+input {
+    padding: 8px;
+    margin-right: 8px;
+}

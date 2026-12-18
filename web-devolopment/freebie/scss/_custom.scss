@@ -1,0 +1,33 @@
+// Brand
+$primary: #4F46E5;
+$primary-dark: #4338CA;
+
+// Accents
+$purple: #A78BFA;
+$blue: #60A5FA;
+$green: #34D399;
+$pink: #FB7185;
+$orange: #F59E0B;
+
+// Neutrals
+$white: #FFFFFF;
+$bg-main: #F8FAFF;
+$bg-section: #EEF2FF;
+$border: #E5E7EB;
+
+// Text
+$heading: #0F172A;
+$text: #475569;
+$muted: #94A3B8;
+
+.color{
+    color: #242f51;
+}
+.button{
+    background-color: #2500f9;
+}
+.hover-link{
+    &:hover{
+        text-decoration: underline;
+    }
+}

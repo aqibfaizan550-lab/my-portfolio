@@ -1,0 +1,2 @@
+﻿<?php include "guard.php"; ?>
+<?php  require_once '../dbc.php';   if(isset($_GET['id'])) {     $id = $_GET['id'];     $sql = "DELETE FROM packages WHERE id = '$id'";          if(mysqli_query($connection, $sql)) {         header("Location: packages_setting.php?msg=deleted");     } else {         header("Location: packages_setting.php?msg=error");     } } else {     header("Location: packages_setting.php"); } exit(); ?>

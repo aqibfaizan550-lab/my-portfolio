@@ -1,0 +1,1173 @@
+11-03-26 [info]: GET / 200 26 - 19.128 ms
+11-03-26 [info]: GET /favicon.ico 404 150 - 7.048 ms
+11-03-26 [info]: GET /api/product 404 150 - 13.421 ms
+11-03-26 [error]: 500 - internal server error - undefined - undefined - undefined
+11-03-26 [info]: GET /api/products 500 1433 - 5.534 ms
+11-03-26 [error]: 500 - internal server error - undefined - undefined - undefined
+11-03-26 [info]: GET /api/products 500 1433 - 15.688 ms
+11-03-26 [info]: GET /api/product 404 150 - 2.304 ms
+11-03-26 [info]: GET /api/products/2 404 153 - 3.244 ms
+11-03-26 [error]: 500 - internal server error - undefined - undefined - undefined
+11-03-26 [info]: GET /api/products 500 1433 - 2.116 ms
+11-03-26 [error]: 500 - internal server error - undefined - undefined - undefined
+11-03-26 [info]: GET /api/products 500 1433 - 13.378 ms
+11-03-26 [error]: 500 - internal server error - undefined - undefined - undefined
+11-03-26 [info]: GET /api/products 500 1433 - 6.938 ms
+11-03-26 [info]: GET /api/order 404 148 - 20.001 ms
+11-03-26 [error]: 401 - you are not logged in please login again - /api/orders - GET - ::1
+11-03-26 [info]: GET /api/orders 401 1396 - 6.958 ms
+11-03-26 [error]: 500 - Operation `products.find()` buffering timed out after 10000ms - /api/products - GET - ::1
+11-03-26 [info]: GET /api/products 500 480 - 10027.078 ms
+11-03-26 [error]: 500 - Operation `products.find()` buffering timed out after 10000ms - /api/products - GET - ::1
+11-03-26 [info]: GET /api/products 500 480 - 10024.329 ms
+11-03-26 [error]: 500 - Operation `products.find()` buffering timed out after 10000ms - /api/products - GET - ::1
+11-03-26 [info]: GET /api/products 500 480 - 10013.997 ms
+11-03-26 [error]: 500 - Operation `products.find()` buffering timed out after 10000ms - /api/products - GET - ::1
+11-03-26 [info]: GET /api/products 500 480 - 10074.909 ms
+11-03-26 [info]: GET / 304 - - 1.928 ms
+11-03-26 [error]: 500 - Operation `products.find()` buffering timed out after 10000ms - /api/products - GET - ::1
+11-03-26 [info]: GET /api/products 500 480 - 10016.983 ms
+11-03-26 [error]: 500 - Operation `products.find()` buffering timed out after 10000ms - /api/products - GET - ::1
+11-03-26 [info]: GET /api/products 500 480 - 10016.352 ms
+11-03-26 [error]: 500 - Operation `products.find()` buffering timed out after 10000ms - /api/products - GET - ::1
+11-03-26 [info]: GET /api/products 500 480 - 10010.331 ms
+11-03-26 [info]: MongoDB successfully connected!
+11-03-26 [info]: GET /api/products 200 3549 - 83.171 ms
+11-03-26 [info]: MongoDB successfully connected!
+11-04-26 [info]: MongoDB successfully connected!
+11-04-26 [info]: GET /api;/products 404 152 - 3.128 ms
+11-04-26 [info]: GET /api;/categories 404 154 - 1.199 ms
+11-04-26 [info]: GET /api;/brands 404 150 - 1.816 ms
+11-04-26 [error]: 401 - you are not logged in please login again - /api/orders - GET - ::1
+11-04-26 [info]: GET /api/orders 401 1396 - 29.024 ms
+11-04-26 [info]: GET /favicon.ico 404 150 - 2.214 ms
+11-04-26 [info]: GET /api 404 142 - 3.611 ms
+11-04-26 [info]: GET /api/products 304 - - 137.436 ms
+11-04-26 [info]: GET /api/ 404 143 - 1.612 ms
+11-04-26 [info]: GET /api;/products 404 152 - 0.391 ms
+11-04-26 [info]: GET /api;/categories 404 154 - 0.646 ms
+11-04-26 [info]: GET /api;/brands 404 150 - 1.069 ms
+11-04-26 [info]: GET /api/products 304 - - 40.600 ms
+11-04-26 [info]: GET /api/categories 200 1990 - 26.822 ms
+11-04-26 [info]: GET /api/brands 200 1990 - 31.389 ms
+11-04-26 [info]: GET /api/products 200 3549 - 50.004 ms
+11-04-26 [info]: GET /api/categories 200 1990 - 68.238 ms
+11-04-26 [info]: GET /api/brands 200 1990 - 27.365 ms
+11-04-26 [info]: GET /api/brands 200 1990 - 80.081 ms
+11-04-26 [info]: GET /api/products 200 3549 - 109.110 ms
+11-04-26 [info]: GET /api/categories 200 1990 - 123.206 ms
+11-04-26 [info]: GET /api/products 200 3549 - 145.330 ms
+11-04-26 [info]: GET /api/brand 404 148 - 2.432 ms
+11-04-26 [info]: GET /api/categories 200 1990 - 156.358 ms
+11-04-26 [info]: GET /api/products 200 3549 - 197.375 ms
+11-04-26 [info]: GET /api/category 404 151 - 0.722 ms
+11-04-26 [info]: GET /api/categories 200 1990 - 10.626 ms
+11-04-26 [info]: GET /api/brands 200 1990 - 5.325 ms
+11-04-26 [info]: GET /api/brands 304 - - 11.079 ms
+11-04-26 [info]: GET /api/categories 304 - - 4.997 ms
+11-04-26 [info]: GET /api/brands 304 - - 5.457 ms
+11-04-26 [info]: GET /api/brands 304 - - 6.655 ms
+11-04-26 [info]: MongoDB successfully connected!
+11-04-26 [info]: GET /api/brands 200 935 - 44.124 ms
+11-04-26 [info]: GET /api/brand 404 148 - 3.739 ms
+11-04-26 [info]: GET /api/categories 200 1990 - 35.751 ms
+11-04-26 [info]: GET /api/products 200 3549 - 54.776 ms
+11-04-26 [info]: GET /api/brand 404 148 - 3.760 ms
+11-04-26 [info]: GET /api/categories 200 1990 - 48.530 ms
+11-04-26 [info]: GET /api/products 200 3549 - 80.369 ms
+11-04-26 [info]: GET /api/categories 200 1990 - 23.647 ms
+11-04-26 [info]: GET /api/brands 200 935 - 30.385 ms
+11-04-26 [info]: GET /api/products 200 3549 - 49.330 ms
+11-05-26 [info]: MongoDB successfully connected!
+11-05-26 [info]: GET /api/categories 200 1990 - 51.160 ms
+11-05-26 [info]: GET /api/brands 200 935 - 63.463 ms
+11-05-26 [info]: GET /api/products 200 3549 - 125.820 ms
+11-05-26 [info]: GET /api/categories 304 - - 9.326 ms
+11-05-26 [info]: GET /api/brands 304 - - 13.179 ms
+11-05-26 [info]: GET /api/categories 304 - - 13.254 ms
+11-05-26 [info]: GET /api/products 304 - - 24.652 ms
+11-05-26 [info]: GET /api/brands 304 - - 15.291 ms
+11-05-26 [info]: GET /api/products 304 - - 13.079 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 7.543 ms
+11-05-26 [info]: GET /api/brands 200 935 - 8.567 ms
+11-05-26 [info]: GET /api/products 200 3549 - 15.526 ms
+11-05-26 [info]: GET /api/categories 304 - - 14.327 ms
+11-05-26 [info]: GET /api/brands 304 - - 19.480 ms
+11-05-26 [info]: GET /api/categories 304 - - 22.286 ms
+11-05-26 [info]: GET /api/brands 304 - - 25.544 ms
+11-05-26 [info]: GET /api/products 304 - - 49.103 ms
+11-05-26 [info]: GET /api/products 304 - - 19.762 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 14.265 ms
+11-05-26 [info]: GET /api/brands 200 935 - 15.888 ms
+11-05-26 [info]: GET /api/products 200 3549 - 27.296 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 9.136 ms
+11-05-26 [info]: GET /api/brands 200 935 - 9.807 ms
+11-05-26 [info]: GET /api/products 200 3549 - 16.361 ms
+11-05-26 [info]: GET /api/products 304 - - 21.393 ms
+11-05-26 [info]: GET /favicon.ico 404 150 - 2.276 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 6.825 ms
+11-05-26 [info]: GET /api/brands 200 935 - 7.375 ms
+11-05-26 [info]: GET /api/products 200 3549 - 13.870 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 6.503 ms
+11-05-26 [info]: GET /api/brands 200 935 - 7.189 ms
+11-05-26 [info]: GET /api/products 200 3549 - 11.431 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 7.080 ms
+11-05-26 [info]: GET /api/brands 200 935 - 7.683 ms
+11-05-26 [info]: GET /api/products 200 3549 - 14.172 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 9.018 ms
+11-05-26 [info]: GET /api/brands 200 935 - 9.883 ms
+11-05-26 [info]: GET /api/products 200 3549 - 16.290 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 8.074 ms
+11-05-26 [info]: GET /api/brands 200 935 - 9.028 ms
+11-05-26 [info]: GET /api/products 200 3549 - 16.167 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 21.885 ms
+11-05-26 [info]: GET /api/brands 200 935 - 23.568 ms
+11-05-26 [info]: GET /api/products 200 3549 - 39.499 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 11.181 ms
+11-05-26 [info]: GET /api/brands 200 935 - 11.513 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 12.485 ms
+11-05-26 [info]: GET /api/products 200 3549 - 21.929 ms
+11-05-26 [info]: GET /api/products 200 3549 - 19.510 ms
+11-05-26 [info]: GET /api/brands 200 935 - 20.307 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 5.372 ms
+11-05-26 [info]: GET /api/brands 200 935 - 5.957 ms
+11-05-26 [info]: GET /api/products 200 3549 - 10.139 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 22.475 ms
+11-05-26 [info]: GET /api/brands 200 935 - 27.540 ms
+11-05-26 [info]: GET /api/products 200 3549 - 44.392 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 19.285 ms
+11-05-26 [info]: GET /api/brands 200 935 - 22.513 ms
+11-05-26 [info]: GET /api/products 200 3549 - 37.056 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 20.733 ms
+11-05-26 [info]: GET /api/brands 200 935 - 24.543 ms
+11-05-26 [info]: GET /api/products 200 3549 - 40.503 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 25.698 ms
+11-05-26 [info]: GET /api/brands 200 935 - 95.809 ms
+11-05-26 [info]: GET /api/products 200 3549 - 126.173 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 18.939 ms
+11-05-26 [info]: GET /api/brands 200 935 - 21.703 ms
+11-05-26 [info]: GET /api/products 200 3549 - 40.097 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 15.320 ms
+11-05-26 [info]: GET /api/brands 200 935 - 16.332 ms
+11-05-26 [info]: GET /api/products 200 3549 - 30.273 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 20.665 ms
+11-05-26 [info]: GET /api/brands 200 935 - 25.057 ms
+11-05-26 [info]: GET /api/products 200 3549 - 46.764 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 5.627 ms
+11-05-26 [info]: GET /api/brands 200 935 - 6.990 ms
+11-05-26 [info]: GET /api/products 200 3549 - 11.617 ms
+11-05-26 [info]: GET /api/brands 304 - - 7.975 ms
+11-05-26 [info]: GET /api/categories 304 - - 2.790 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 12.062 ms
+11-05-26 [info]: GET /api/brands 200 935 - 20.800 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 22.824 ms
+11-05-26 [info]: GET /api/brands 200 935 - 23.086 ms
+11-05-26 [info]: GET /api/products 200 3549 - 33.568 ms
+11-05-26 [info]: GET /api/products 200 3549 - 33.940 ms
+11-05-26 [info]: GET /api/products 304 - - 22.718 ms
+11-05-26 [info]: GET /api/contact 404 150 - 4.636 ms
+11-05-26 [info]: GET /api/brands 304 - - 10.108 ms
+11-05-26 [info]: GET /api/contact 404 150 - 1.846 ms
+11-05-26 [info]: MongoDB successfully connected!
+11-05-26 [info]: GET /api/contact 404 150 - 55.684 ms
+11-05-26 [info]: GET /api/contact 404 150 - 5.809 ms
+11-05-26 [info]: MongoDB successfully connected!
+11-05-26 [error]: 500 - Converting circular structure to JSON
+    --> starting at object with constructor 'MongoClient'
+    |     property 's' -> object with constructor 'Object'
+    |     property 'sessionPool' -> object with constructor 'ServerSessionPool'
+    --- property 'client' closes the circle - /api/contact - GET - ::1
+11-05-26 [info]: GET /api/contact 500 1842 - 72.602 ms
+11-05-26 [error]: 500 - Converting circular structure to JSON
+    --> starting at object with constructor 'MongoClient'
+    |     property 's' -> object with constructor 'Object'
+    |     property 'sessionPool' -> object with constructor 'ServerSessionPool'
+    --- property 'client' closes the circle - /api/contact - GET - ::1
+11-05-26 [info]: GET /api/contact 500 1842 - 21.640 ms
+11-05-26 [info]: MongoDB successfully connected!
+11-05-26 [info]: GET /api/contact 200 36 - 87.335 ms
+11-05-26 [info]: GET /api/contact 304 - - 13.171 ms
+11-05-26 [info]: MongoDB successfully connected!
+11-05-26 [info]: GET /api/contact 304 - - 79.370 ms
+11-05-26 [info]: GET /api/contact 304 - - 10.323 ms
+11-05-26 [info]: GET /api/categories 200 1990 - 25.520 ms
+11-05-26 [info]: GET /api/brands 200 935 - 27.034 ms
+11-05-26 [info]: GET /api/products 200 3549 - 38.616 ms
+11-05-26 [info]: POST /api/contact 201 283 - 165.746 ms
+11-05-26 [info]: GET /api/contact 200 237 - 8.940 ms
+11-06-26 [info]: MongoDB successfully connected!
+11-06-26 [info]: GET /api/categories 200 1990 - 32.121 ms
+11-06-26 [info]: GET /api/brands 200 935 - 41.038 ms
+11-06-26 [info]: GET /api/products 200 3549 - 79.751 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 29.261 ms
+11-06-26 [info]: GET /api/brands 200 935 - 33.490 ms
+11-06-26 [info]: GET /api/products 200 3549 - 54.373 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 13.484 ms
+11-06-26 [info]: GET /api/brands 200 935 - 14.375 ms
+11-06-26 [info]: GET /api/products 200 3549 - 23.434 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 9.760 ms
+11-06-26 [info]: GET /api/brands 200 935 - 9.511 ms
+11-06-26 [info]: GET /api/products 200 3549 - 16.944 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 5.501 ms
+11-06-26 [info]: GET /api/brands 200 935 - 7.022 ms
+11-06-26 [info]: GET /api/products 200 3549 - 12.172 ms
+11-06-26 [info]: GET /api/products/undefined 404 161 - 4.701 ms
+11-06-26 [info]: GET /api/products/undefined 404 161 - 1.979 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 14.116 ms
+11-06-26 [info]: GET /api/brands 200 935 - 16.404 ms
+11-06-26 [info]: GET /api/products 200 3549 - 27.831 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 404 176 - 3.337 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 404 176 - 2.068 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 404 176 - 1.415 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 404 176 - 1.198 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 404 176 - 2.361 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 404 176 - 1.735 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 6.600 ms
+11-06-26 [info]: GET /api/brands 200 935 - 7.748 ms
+11-06-26 [info]: GET /api/products 200 3549 - 14.285 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ae 404 176 - 1.832 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ae 404 176 - 2.173 ms
+11-06-26 [info]: GET /api/products 304 - - 23.884 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 404 176 - 2.032 ms
+11-06-26 [info]: GET /api/products/ 200 3549 - 21.429 ms
+11-06-26 [info]: GET /favicon.ico 404 150 - 0.859 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 404 176 - 2.051 ms
+11-06-26 [info]: MongoDB successfully connected!
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 133.513 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 304 - - 20.938 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 24.637 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 40.688 ms
+11-06-26 [info]: GET /api/brands 200 935 - 62.926 ms
+11-06-26 [info]: GET /api/products 200 3549 - 111.629 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 16.358 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 13.346 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 23.269 ms
+11-06-26 [info]: GET /api/brands 200 935 - 26.049 ms
+11-06-26 [info]: GET /api/products 200 3549 - 44.083 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 79.005 ms
+11-06-26 [info]: GET /api/brands 200 935 - 149.323 ms
+11-06-26 [info]: GET /api/products 200 3549 - 221.028 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 35.025 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 26.645 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 17.525 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 304 - - 17.381 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 20.185 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 21.273 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 304 - - 6.789 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 304 - - 7.201 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 304 - - 9.385 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 304 - - 7.631 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 8.666 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 6.577 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 17.383 ms
+11-06-26 [info]: GET /api/brands 200 935 - 21.885 ms
+11-06-26 [info]: GET /api/products 200 3549 - 36.950 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 304 - - 13.411 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 304 - - 14.913 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 21.850 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 43.387 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 13.784 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 12.881 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 22.235 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 24.041 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 25.024 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 25.796 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 40.522 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 34.796 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 25.441 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 28.229 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 21.281 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 19.086 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 35.704 ms
+11-06-26 [info]: GET /api/brands 200 935 - 43.822 ms
+11-06-26 [info]: GET /api/products 200 3549 - 62.038 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 19.184 ms
+11-06-26 [info]: GET /api/brands 200 935 - 21.457 ms
+11-06-26 [info]: GET /api/products 200 3549 - 49.682 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 28.181 ms
+11-06-26 [info]: GET /api/brands 200 935 - 30.458 ms
+11-06-26 [info]: GET /api/products 200 3549 - 52.499 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 17.482 ms
+11-06-26 [info]: GET /api/products 200 3549 - 41.768 ms
+11-06-26 [info]: GET /api/brands 200 935 - 19.510 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ae 200 594 - 15.447 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ae 200 594 - 16.454 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ae 200 594 - 11.927 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ae 304 - - 10.047 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ae 200 594 - 10.182 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ae 200 594 - 20.090 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ae 304 - - 14.909 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ae 200 594 - 14.943 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 20.788 ms
+11-06-26 [info]: GET /api/brands 200 935 - 28.977 ms
+11-06-26 [info]: GET /api/products 200 3549 - 43.328 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752ae 200 594 - 5.598 ms
+11-06-26 [info]: OPTIONS /api/cart/add 204 0 - 3.401 ms
+11-06-26 [info]: MongoDB successfully connected!
+11-06-26 [info]: GET /api/categories 200 1990 - 96.793 ms
+11-06-26 [info]: GET /api/brands 200 935 - 123.553 ms
+11-06-26 [info]: GET /api/products 200 3549 - 277.896 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 45.584 ms
+11-06-26 [info]: GET /api/brands 200 935 - 64.953 ms
+11-06-26 [info]: GET /api/products 200 3549 - 105.193 ms
+11-06-26 [info]: GET /api/products/6ae999c02637114afda752af 200 628 - 53.888 ms
+11-06-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-06-26 [info]: GET /api/cart 401 1396 - 4.490 ms
+11-06-26 [info]: GET /favicon.ico 404 150 - 5.522 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 15.087 ms
+11-06-26 [info]: GET /api/brands 200 935 - 18.432 ms
+11-06-26 [info]: GET /api/products 200 3549 - 32.968 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 24.333 ms
+11-06-26 [info]: GET /api/brands 200 935 - 25.028 ms
+11-06-26 [info]: GET /api/products 200 3549 - 43.196 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 8.418 ms
+11-06-26 [info]: GET /api/brands 200 935 - 14.192 ms
+11-06-26 [info]: GET /api/products 200 3549 - 22.303 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 7.156 ms
+11-06-26 [info]: GET /api/brands 200 935 - 8.601 ms
+11-06-26 [info]: GET /api/products 200 3549 - 15.019 ms
+11-06-26 [info]: POST /api/auth/register 201 269 - 439.720 ms
+11-06-26 [info]: POST /api/auth/login 200 435 - 417.520 ms
+11-06-26 [error]: 400 - Yeh email pehle se registered hai! - /api/auth/register - POST - ::1
+11-06-26 [info]: POST /api/auth/register 400 338 - 12.207 ms
+11-06-26 [info]: POST /api/auth/register 201 269 - 404.621 ms
+11-06-26 [info]: POST /api/auth/login 200 435 - 437.030 ms
+11-06-26 [info]: GET /api/products 200 3549 - 22.410 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 15.815 ms
+11-06-26 [info]: GET /api/brands 200 935 - 21.068 ms
+11-06-26 [info]: POST /api/auth/login 200 435 - 413.488 ms
+11-06-26 [info]: GET /api/products 200 3549 - 22.897 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 12.024 ms
+11-06-26 [info]: GET /api/brands 200 935 - 15.176 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 24.277 ms
+11-06-26 [info]: GET /api/brands 200 935 - 30.823 ms
+11-06-26 [info]: GET /api/products 200 3549 - 50.444 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 15.982 ms
+11-06-26 [info]: GET /api/brands 200 935 - 17.391 ms
+11-06-26 [info]: GET /api/products 200 3549 - 28.530 ms
+11-06-26 [info]: POST /api/auth/register 201 268 - 407.339 ms
+11-06-26 [info]: POST /api/auth/login 200 434 - 349.060 ms
+11-06-26 [info]: GET /api/products 200 3549 - 16.286 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 9.654 ms
+11-06-26 [info]: GET /api/brands 200 935 - 11.403 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 5.877 ms
+11-06-26 [info]: GET /api/brands 200 935 - 7.580 ms
+11-06-26 [info]: GET /api/products 200 3549 - 12.493 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 6.197 ms
+11-06-26 [info]: GET /api/brands 200 935 - 6.850 ms
+11-06-26 [info]: GET /api/products 200 3549 - 11.917 ms
+11-06-26 [info]: OPTIONS /api/auth/login 200 4 - 3.337 ms
+11-06-26 [error]: 400 - Yeh email pehle se registered hai! - /api/auth/register - POST - ::1
+11-06-26 [info]: POST /api/auth/register 400 338 - 8.817 ms
+11-06-26 [info]: OPTIONS /api/auth/register 200 4 - 0.481 ms
+11-06-26 [info]: OPTIONS /api/auth/register 200 4 - 1.878 ms
+11-06-26 [info]: MongoDB successfully connected!
+11-06-26 [info]: GET /api/contact 304 - - 103.490 ms
+11-06-26 [info]: POST /api/contact 201 272 - 137.321 ms
+11-06-26 [info]: GET /api/contact 200 428 - 13.208 ms
+11-06-26 [error]: 400 - Yeh email pehle se registered hai! - /api/auth/register - POST - ::1
+11-06-26 [info]: POST /api/auth/register 400 338 - 24.850 ms
+11-06-26 [error]: 400 - Yeh email pehle se registered hai! - /api/auth/register - POST - ::1
+11-06-26 [info]: POST /api/auth/register 400 338 - 12.259 ms
+11-06-26 [info]: POST /api/auth/register 201 268 - 430.560 ms
+11-06-26 [info]: POST /api/auth/login 200 434 - 392.910 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 43.462 ms
+11-06-26 [info]: GET /api/brands 200 935 - 48.955 ms
+11-06-26 [info]: GET /api/products 200 3549 - 79.780 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 12.532 ms
+11-06-26 [info]: GET /api/brands 200 935 - 13.196 ms
+11-06-26 [info]: GET /api/products 200 3549 - 20.164 ms
+11-06-26 [info]: POST /api/auth/login 200 435 - 395.562 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 17.476 ms
+11-06-26 [info]: GET /api/brands 200 935 - 20.132 ms
+11-06-26 [info]: GET /api/products 200 3549 - 32.654 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 9.047 ms
+11-06-26 [info]: GET /api/brands 200 935 - 10.725 ms
+11-06-26 [info]: GET /api/products 200 3549 - 19.825 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 7.328 ms
+11-06-26 [info]: GET /api/brands 200 935 - 7.670 ms
+11-06-26 [info]: GET /api/products 200 3549 - 13.762 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 7.322 ms
+11-06-26 [info]: GET /api/brands 200 935 - 8.214 ms
+11-06-26 [info]: GET /api/products 200 3549 - 13.415 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 6.032 ms
+11-06-26 [info]: GET /api/brands 200 935 - 6.736 ms
+11-06-26 [info]: GET /api/products 200 3549 - 13.132 ms
+11-06-26 [info]: POST /api/auth/login 200 435 - 382.510 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 15.622 ms
+11-06-26 [info]: GET /api/brands 200 935 - 18.925 ms
+11-06-26 [info]: GET /api/products 200 3549 - 31.970 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 20.802 ms
+11-06-26 [info]: GET /api/brands 200 935 - 23.782 ms
+11-06-26 [info]: GET /api/products 200 3549 - 43.634 ms
+11-06-26 [info]: POST /api/auth/login 200 435 - 368.184 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 19.895 ms
+11-06-26 [info]: GET /api/brands 200 935 - 21.323 ms
+11-06-26 [info]: GET /api/products 200 3549 - 36.247 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 9.045 ms
+11-06-26 [info]: GET /api/brands 200 935 - 9.959 ms
+11-06-26 [info]: GET /api/products 200 3549 - 15.980 ms
+11-06-26 [info]: POST /api/auth/register 201 255 - 380.187 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 18.347 ms
+11-06-26 [info]: GET /api/brands 200 935 - 20.486 ms
+11-06-26 [info]: GET /api/products 200 3549 - 37.081 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 8.780 ms
+11-06-26 [info]: GET /api/brands 200 935 - 9.934 ms
+11-06-26 [info]: GET /api/products 200 3549 - 15.396 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 6.710 ms
+11-06-26 [info]: GET /api/brands 200 935 - 7.507 ms
+11-06-26 [info]: GET /api/products 200 3549 - 12.240 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 16.504 ms
+11-06-26 [info]: GET /api/brands 200 935 - 17.266 ms
+11-06-26 [info]: GET /api/products 200 3549 - 30.537 ms
+11-06-26 [info]: POST /api/auth/login 200 435 - 284.259 ms
+11-06-26 [info]: POST /api/auth/login 200 435 - 201.781 ms
+11-06-26 [info]: POST /api/auth/login 200 435 - 371.329 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 13.644 ms
+11-06-26 [info]: GET /api/brands 200 935 - 16.508 ms
+11-06-26 [info]: GET /api/products 200 3549 - 29.898 ms
+11-06-26 [info]: GET /api/categories 200 1990 - 17.539 ms
+11-06-26 [info]: GET /api/brands 200 935 - 19.135 ms
+11-06-26 [info]: GET /api/products 200 3549 - 31.605 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 13.815 ms
+11-07-26 [info]: GET /api/brands 200 935 - 15.962 ms
+11-07-26 [info]: GET /api/products 200 3549 - 28.160 ms
+11-07-26 [info]: POST /api/auth/login 200 435 - 367.122 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 7.280 ms
+11-07-26 [info]: GET /api/brands 200 935 - 12.963 ms
+11-07-26 [info]: GET /api/products 200 3549 - 29.063 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 7.014 ms
+11-07-26 [info]: GET /api/brands 200 935 - 7.245 ms
+11-07-26 [info]: GET /api/products 200 3549 - 12.390 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 15.267 ms
+11-07-26 [info]: GET /api/brands 200 935 - 17.869 ms
+11-07-26 [info]: GET /api/products 200 3549 - 29.874 ms
+11-07-26 [info]: GET /api/products 200 3549 - 10.357 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 15.903 ms
+11-07-26 [info]: GET /api/brands 200 935 - 9.970 ms
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1396 - 71.424 ms
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1396 - 5.457 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 13.534 ms
+11-07-26 [info]: GET /api/brands 200 935 - 12.933 ms
+11-07-26 [info]: GET /api/products 200 3549 - 37.212 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 98.881 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 14.190 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 12.976 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 12.146 ms
+11-07-26 [info]: POST /api/cart/add 404 152 - 10.802 ms
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1396 - 1.723 ms
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1396 - 2.399 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 6.969 ms
+11-07-26 [info]: GET /api/brands 200 935 - 9.670 ms
+11-07-26 [info]: GET /api/products 200 3549 - 15.702 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 9.750 ms
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1396 - 2.364 ms
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1396 - 2.396 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 4.897 ms
+11-07-26 [info]: GET /api/brands 200 935 - 6.181 ms
+11-07-26 [info]: GET /api/products 200 3549 - 10.487 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 6.081 ms
+11-07-26 [info]: POST /api/cart/add 404 152 - 1.850 ms
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1396 - 2.757 ms
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1396 - 4.826 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 7.280 ms
+11-07-26 [info]: GET /api/brands 200 935 - 7.842 ms
+11-07-26 [info]: GET /api/products 200 3549 - 13.885 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ac 200 604 - 9.468 ms
+11-07-26 [info]: POST /api/cart/add 404 152 - 1.839 ms
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1396 - 2.873 ms
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1396 - 1.924 ms
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1396 - 3.884 ms
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1396 - 3.794 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 16.208 ms
+11-07-26 [info]: GET /api/brands 200 935 - 18.271 ms
+11-07-26 [info]: GET /api/products 200 3549 - 32.660 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 22.393 ms
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - POST - ::1
+11-07-26 [info]: POST /api/cart 401 1396 - 3.587 ms
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1396 - 2.297 ms
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1396 - 2.854 ms
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1396 - 1.682 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1418 - 6.860 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1418 - 6.723 ms
+11-07-26 [info]: MongoDB successfully connected!
+11-07-26 [info]: MongoDB successfully connected!
+11-07-26 [info]: MongoDB successfully connected!
+11-07-26 [info]: GET / 200 26 - 48.882 ms
+11-07-26 [info]: GET /favicon.ico 404 150 - 9.748 ms
+11-07-26 [info]: GET /api/products 304 - - 221.612 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 98.084 ms
+11-07-26 [info]: GET /api/brands 200 935 - 104.043 ms
+11-07-26 [info]: GET /api/products 200 3549 - 173.925 ms
+11-07-26 [info]: GET /api/products 200 3549 - 158.664 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 179.476 ms
+11-07-26 [info]: GET /api/brands 200 935 - 221.744 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 45.694 ms
+11-07-26 [info]: GET /api/brands 200 935 - 59.109 ms
+11-07-26 [info]: GET /api/products 200 3549 - 111.204 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ae 200 594 - 51.504 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [info]: POST /api/cart 401 1418 - 122.073 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1418 - 2.155 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1418 - 2.816 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 8.956 ms
+11-07-26 [info]: GET /api/brands 200 935 - 9.852 ms
+11-07-26 [info]: GET /api/products 200 3549 - 16.796 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ae 200 594 - 6.967 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [info]: POST /api/cart 401 1418 - 1.547 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1418 - 1.668 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1418 - 1.404 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 9.173 ms
+11-07-26 [info]: GET /api/brands 200 935 - 11.304 ms
+11-07-26 [info]: GET /api/products 200 3549 - 18.703 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 14.223 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [info]: POST /api/cart 401 1418 - 5.003 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1418 - 5.130 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1418 - 4.207 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 95.760 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1418 - 6.781 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1418 - 9.718 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [info]: POST /api/cart 401 1418 - 6.090 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1418 - 3.814 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1418 - 8.327 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [info]: POST /api/cart 401 1418 - 1.632 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1418 - 2.635 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1418 - 2.645 ms
+11-07-26 [error]: 401 - you are not logged in please login again - /api/cart - GET - ::1
+11-07-26 [info]: GET /api/cart 401 1396 - 1.987 ms
+11-07-26 [info]: GET /api/products 304 - - 18.137 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 5.605 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 15.286 ms
+11-07-26 [info]: GET /api/brands 200 935 - 17.328 ms
+11-07-26 [info]: GET /api/products 200 3549 - 26.785 ms
+11-07-26 [info]: POST /api/auth/register 201 257 - 138.465 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 5.061 ms
+11-07-26 [info]: GET /api/brands 200 935 - 5.892 ms
+11-07-26 [info]: GET /api/products 200 3549 - 9.751 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 5.091 ms
+11-07-26 [info]: GET /api/brands 200 935 - 5.407 ms
+11-07-26 [info]: GET /api/products 200 3549 - 10.229 ms
+11-07-26 [info]: POST /api/auth/login 200 423 - 195.888 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 8.123 ms
+11-07-26 [info]: GET /api/brands 200 935 - 8.902 ms
+11-07-26 [info]: GET /api/products 200 3549 - 14.733 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 6.922 ms
+11-07-26 [info]: GET /api/brands 200 935 - 8.255 ms
+11-07-26 [info]: GET /api/products 200 3549 - 13.403 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 14.762 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [info]: POST /api/cart 401 1418 - 4.441 ms
+11-07-26 [info]: POST /api/auth/login 200 423 - 130.370 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 5.589 ms
+11-07-26 [info]: GET /api/brands 200 935 - 6.736 ms
+11-07-26 [info]: GET /api/products 200 3549 - 10.606 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 8.658 ms
+11-07-26 [info]: GET /api/brands 200 935 - 9.488 ms
+11-07-26 [info]: GET /api/products 200 3549 - 16.233 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 12.746 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 10.193 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [info]: POST /api/cart 401 1418 - 2.152 ms
+11-07-26 [info]: POST /api/auth/login 200 435 - 99.411 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 5.083 ms
+11-07-26 [info]: GET /api/brands 200 935 - 5.933 ms
+11-07-26 [info]: GET /api/products 200 3549 - 8.579 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 9.708 ms
+11-07-26 [info]: GET /api/brands 200 935 - 11.213 ms
+11-07-26 [info]: GET /api/products 200 3549 - 18.849 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ae 200 594 - 11.449 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [info]: POST /api/cart 401 1418 - 2.950 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 9.438 ms
+11-07-26 [info]: GET /api/brands 200 935 - 10.752 ms
+11-07-26 [info]: GET /api/products 200 3549 - 18.877 ms
+11-07-26 [info]: POST /api/auth/login 200 435 - 109.123 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 4.985 ms
+11-07-26 [info]: GET /api/brands 200 935 - 6.171 ms
+11-07-26 [info]: GET /api/products 200 3549 - 9.146 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 5.667 ms
+11-07-26 [info]: GET /api/brands 200 935 - 6.416 ms
+11-07-26 [info]: GET /api/products 200 3549 - 12.275 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 8.856 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [info]: POST /api/cart 401 1418 - 3.656 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 23.826 ms
+11-07-26 [info]: GET /api/brands 200 935 - 30.264 ms
+11-07-26 [info]: GET /api/products 200 3549 - 51.272 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 11.839 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 13.335 ms
+11-07-26 [info]: GET /api/brands 200 935 - 15.912 ms
+11-07-26 [info]: GET /api/products 200 3549 - 26.857 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ae 200 594 - 8.881 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [info]: POST /api/cart 401 1418 - 2.766 ms
+11-07-26 [info]: MongoDB successfully connected!
+11-07-26 [info]: POST /api/auth/login 200 435 - 197.421 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 12.107 ms
+11-07-26 [info]: GET /api/brands 200 935 - 12.908 ms
+11-07-26 [info]: GET /api/products 200 3549 - 23.970 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 11.944 ms
+11-07-26 [info]: GET /api/brands 200 935 - 13.335 ms
+11-07-26 [info]: GET /api/products 200 3549 - 27.371 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 32.194 ms
+11-07-26 [info]: POST /api/cart 200 351 - 104.265 ms
+11-07-26 [info]: GET /api/cart 200 461 - 16.907 ms
+11-07-26 [info]: GET /api/cart 304 - - 14.321 ms
+11-07-26 [info]: GET /api/cart 304 - - 30.205 ms
+11-07-26 [info]: GET /api/cart 304 - - 29.012 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 29.025 ms
+11-07-26 [info]: GET /api/brands 200 935 - 36.944 ms
+11-07-26 [info]: GET /api/products 200 3549 - 56.856 ms
+11-07-26 [info]: POST /api/auth/login 200 435 - 318.147 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 10.399 ms
+11-07-26 [info]: GET /api/brands 200 935 - 13.843 ms
+11-07-26 [info]: GET /api/products 200 3549 - 21.903 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 12.045 ms
+11-07-26 [info]: GET /api/brands 200 935 - 13.748 ms
+11-07-26 [info]: GET /api/products 200 3549 - 24.176 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 10.072 ms
+11-07-26 [info]: POST /api/cart 200 351 - 63.914 ms
+11-07-26 [info]: GET /api/cart 200 461 - 14.376 ms
+11-07-26 [info]: GET /api/cart 304 - - 14.027 ms
+11-07-26 [info]: GET /api/cart 304 - - 22.090 ms
+11-07-26 [info]: GET /api/cart 304 - - 20.652 ms
+11-07-26 [info]: PUT /api/cart/update 404 154 - 2.357 ms
+11-07-26 [info]: PUT /api/cart/update 404 154 - 1.163 ms
+11-07-26 [info]: PUT /api/cart/update 404 154 - 0.805 ms
+11-07-26 [info]: PUT /api/cart/update 404 154 - 0.942 ms
+11-07-26 [info]: PUT /api/cart/update 404 154 - 0.762 ms
+11-07-26 [info]: PUT /api/cart/update 404 154 - 1.081 ms
+11-07-26 [info]: PUT /api/cart/update 404 154 - 3.677 ms
+11-07-26 [info]: PUT /api/cart/update 404 154 - 4.763 ms
+11-07-26 [info]: PUT /api/cart/update 404 154 - 2.576 ms
+11-07-26 [info]: PUT /api/cart/update 404 154 - 1.481 ms
+11-07-26 [info]: GET /api/cart 304 - - 24.343 ms
+11-07-26 [info]: GET /api/cart 304 - - 33.876 ms
+11-07-26 [info]: PUT /api/cart/update 404 154 - 1.836 ms
+11-07-26 [info]: GET /api/cart 304 - - 27.052 ms
+11-07-26 [info]: GET /api/cart 304 - - 27.835 ms
+11-07-26 [info]: PUT /api/cart/update 404 154 - 1.972 ms
+11-07-26 [info]: GET /api/cart 304 - - 23.694 ms
+11-07-26 [info]: GET /api/cart 304 - - 26.407 ms
+11-07-26 [info]: PUT /api/cart/update 404 154 - 3.341 ms
+11-07-26 [info]: PUT /api/cart/update 404 154 - 2.444 ms
+11-07-26 [info]: PUT /api/cart/update 404 154 - 2.665 ms
+11-07-26 [info]: GET /api/cart 304 - - 22.155 ms
+11-07-26 [info]: GET /api/cart 304 - - 24.615 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 22.414 ms
+11-07-26 [info]: GET /api/cart 200 461 - 18.953 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 24.612 ms
+11-07-26 [info]: GET /api/cart 200 461 - 21.504 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 17.562 ms
+11-07-26 [info]: GET /api/cart 200 461 - 14.467 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 23.846 ms
+11-07-26 [info]: GET /api/cart 200 461 - 21.443 ms
+11-07-26 [info]: GET /api/cart 304 - - 19.438 ms
+11-07-26 [info]: GET /api/cart 304 - - 22.185 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 19.320 ms
+11-07-26 [info]: GET /api/cart 200 461 - 19.884 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 21.512 ms
+11-07-26 [info]: GET /api/cart 200 461 - 17.688 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 15.382 ms
+11-07-26 [info]: GET /api/cart 200 461 - 12.574 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 11.837 ms
+11-07-26 [info]: GET /api/cart 200 461 - 9.504 ms
+11-07-26 [info]: DELETE /api/cart/6ae999c02637114afda752ad 200 359 - 10.333 ms
+11-07-26 [info]: GET /api/cart 304 - - 11.954 ms
+11-07-26 [info]: DELETE /api/cart/6ae999c02637114afda752ad 200 359 - 13.991 ms
+11-07-26 [info]: GET /api/cart 304 - - 18.167 ms
+11-07-26 [info]: DELETE /api/cart/6ae999c02637114afda752ad 200 359 - 15.918 ms
+11-07-26 [info]: GET /api/cart 304 - - 18.376 ms
+11-07-26 [info]: DELETE /api/cart/6ae999c02637114afda752ad 200 359 - 15.402 ms
+11-07-26 [info]: GET /api/cart 304 - - 18.464 ms
+11-07-26 [info]: DELETE /api/cart/6ae999c02637114afda752ad 200 359 - 16.532 ms
+11-07-26 [info]: GET /api/cart 304 - - 19.500 ms
+11-07-26 [info]: GET /api/cart 304 - - 20.323 ms
+11-07-26 [info]: GET /api/cart 304 - - 23.852 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 13.831 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 11.351 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 11.756 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 9.662 ms
+11-07-26 [error]: MongoDB connection error: Socket 'connect' timed out after 32816ms (connectTimeoutMS: 30000)
+11-07-26 [info]: MongoDB successfully connected!
+11-07-26 [info]: GET /api/categories 200 1990 - 234.303 ms
+11-07-26 [info]: GET /api/brands 200 935 - 230.200 ms
+11-07-26 [info]: GET /api/products 200 3549 - 300.512 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 34.093 ms
+11-07-26 [info]: GET /api/brands 200 935 - 44.475 ms
+11-07-26 [info]: GET /api/products 200 3549 - 78.493 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 19.504 ms
+11-07-26 [info]: GET /api/brands 200 935 - 20.128 ms
+11-07-26 [info]: GET /api/products 200 3549 - 34.709 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 11.985 ms
+11-07-26 [info]: GET /api/brands 200 935 - 13.501 ms
+11-07-26 [info]: GET /api/products 200 3549 - 21.545 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 49.671 ms
+11-07-26 [error]: 401 - Not authorized, token failed ya expire ho gaya hai! - /api/cart - POST - ::1
+11-07-26 [info]: POST /api/cart 401 1418 - 197.535 ms
+11-07-26 [info]: POST /api/auth/login 200 435 - 453.915 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 16.469 ms
+11-07-26 [info]: GET /api/brands 200 935 - 19.387 ms
+11-07-26 [info]: GET /api/products 200 3549 - 33.544 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 21.984 ms
+11-07-26 [info]: GET /api/brands 200 935 - 28.587 ms
+11-07-26 [info]: GET /api/products 200 3549 - 61.522 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 8.499 ms
+11-07-26 [info]: POST /api/cart 200 351 - 84.095 ms
+11-07-26 [info]: GET /api/cart 200 461 - 13.185 ms
+11-07-26 [info]: GET /api/cart 304 - - 8.735 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 31.977 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 23.107 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 25.291 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 22.800 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 22.763 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 22.082 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 19.679 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 18.347 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 18.488 ms
+11-07-26 [info]: GET /api/cart 200 461 - 11.337 ms
+11-07-26 [info]: GET /api/cart 304 - - 8.290 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 20.207 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 21.083 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 21.331 ms
+11-07-26 [info]: GET /api/cart 200 461 - 12.330 ms
+11-07-26 [info]: GET /api/cart 304 - - 16.868 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 23.552 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 24.140 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 19.545 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 20.777 ms
+11-07-26 [info]: DELETE /api/cart/6ae999c02637114afda752ad 200 359 - 26.376 ms
+11-07-26 [info]: GET /api/cart 200 461 - 18.362 ms
+11-07-26 [info]: DELETE /api/cart/6ae999c02637114afda752ad 200 359 - 18.261 ms
+11-07-26 [info]: GET /api/cart 304 - - 17.738 ms
+11-07-26 [info]: DELETE /api/cart/6ae999c02637114afda752ad 200 359 - 18.153 ms
+11-07-26 [info]: GET /api/cart 304 - - 18.172 ms
+11-07-26 [info]: DELETE /api/cart/6ae999c02637114afda752ad 200 359 - 19.307 ms
+11-07-26 [info]: GET /api/cart 304 - - 17.793 ms
+11-07-26 [info]: DELETE /api/cart/6ae999c02637114afda752ad 200 359 - 7.071 ms
+11-07-26 [info]: GET /api/cart 304 - - 9.051 ms
+11-07-26 [info]: DELETE /api/cart/6ae999c02637114afda752ad 200 359 - 26.092 ms
+11-07-26 [info]: GET /api/cart 304 - - 9.149 ms
+11-07-26 [info]: DELETE /api/cart/6ae999c02637114afda752ad 200 359 - 7.689 ms
+11-07-26 [info]: GET /api/cart 304 - - 9.530 ms
+11-07-26 [info]: DELETE /api/cart/6ae999c02637114afda752ad 200 359 - 8.469 ms
+11-07-26 [info]: GET /api/cart 304 - - 10.625 ms
+11-07-26 [info]: DELETE /api/cart/6ae999c02637114afda752ad 200 359 - 12.110 ms
+11-07-26 [info]: GET /api/cart 304 - - 10.878 ms
+11-07-26 [info]: DELETE /api/cart/6ae999c02637114afda752ad 200 359 - 18.709 ms
+11-07-26 [info]: GET /api/cart 304 - - 22.411 ms
+11-07-26 [info]: GET /api/cart 304 - - 10.699 ms
+11-07-26 [info]: GET /api/cart 304 - - 7.976 ms
+11-07-26 [info]: DELETE /api/cart/6ae999c02637114afda752ad 200 359 - 18.805 ms
+11-07-26 [info]: GET /api/cart 304 - - 23.719 ms
+11-07-26 [info]: DELETE /api/cart/6ae999c02637114afda752ad 200 359 - 17.188 ms
+11-07-26 [info]: GET /api/cart 304 - - 18.999 ms
+11-07-26 [info]: DELETE /api/cart/6ae999c02637114afda752ad 200 359 - 17.527 ms
+11-07-26 [info]: GET /api/cart 304 - - 17.987 ms
+11-07-26 [info]: DELETE /api/cart/6ae999c02637114afda752ad 200 359 - 15.843 ms
+11-07-26 [info]: GET /api/cart 304 - - 17.575 ms
+11-07-26 [info]: DELETE /api/cart/6ae999c02637114afda752ad 200 359 - 18.090 ms
+11-07-26 [info]: GET /api/cart 304 - - 20.037 ms
+11-07-26 [info]: GET /api/cart 304 - - 11.487 ms
+11-07-26 [info]: GET /api/cart 304 - - 11.699 ms
+11-07-26 [info]: DELETE /api/cart/6aeedf995f261b9f6966afd6 200 359 - 17.806 ms
+11-07-26 [info]: GET /api/cart 304 - - 19.204 ms
+11-07-26 [info]: DELETE /api/cart/6aeedf995f261b9f6966afd6 200 359 - 17.316 ms
+11-07-26 [info]: GET /api/cart 304 - - 22.871 ms
+11-07-26 [info]: DELETE /api/cart/6aeedf995f261b9f6966afd6 200 359 - 17.377 ms
+11-07-26 [info]: GET /api/cart 304 - - 21.691 ms
+11-07-26 [info]: GET /api/cart 304 - - 7.697 ms
+11-07-26 [info]: GET /api/cart 304 - - 8.071 ms
+11-07-26 [info]: DELETE /api/cart/6aeedf995f261b9f6966afd6 200 359 - 19.781 ms
+11-07-26 [info]: GET /api/cart 304 - - 19.736 ms
+11-07-26 [info]: DELETE /api/cart/6aeedf995f261b9f6966afd6 200 359 - 19.859 ms
+11-07-26 [info]: GET /api/cart 304 - - 19.647 ms
+11-07-26 [info]: DELETE /api/cart/6aeedf995f261b9f6966afd6 200 359 - 20.286 ms
+11-07-26 [info]: GET /api/cart 304 - - 18.765 ms
+11-07-26 [info]: GET /api/cart 304 - - 9.100 ms
+11-07-26 [info]: GET /api/cart 304 - - 9.413 ms
+11-07-26 [info]: DELETE /api/cart/6aeedf995f261b9f6966afd6 200 359 - 16.383 ms
+11-07-26 [info]: GET /api/cart 304 - - 21.341 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 23.001 ms
+11-07-26 [info]: MongoDB successfully connected!
+11-07-26 [info]: GET /api/cart 200 461 - 86.141 ms
+11-07-26 [info]: GET /api/cart 304 - - 16.505 ms
+11-07-26 [info]: DELETE /api/cart/6aeedf995f261b9f6966afd6 200 262 - 108.370 ms
+11-07-26 [info]: GET /api/cart 200 204 - 27.400 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 44.817 ms
+11-07-26 [info]: GET /api/brands 200 935 - 54.988 ms
+11-07-26 [info]: GET /api/products 200 3549 - 88.856 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ad 200 600 - 10.976 ms
+11-07-26 [info]: POST /api/cart 200 351 - 147.444 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 25.921 ms
+11-07-26 [info]: GET /api/brands 200 935 - 32.280 ms
+11-07-26 [info]: GET /api/products 200 3549 - 49.293 ms
+11-07-26 [info]: GET /api/products/6ae999c02637114afda752ae 200 594 - 9.534 ms
+11-07-26 [info]: POST /api/cart 200 449 - 36.679 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 11.602 ms
+11-07-26 [info]: GET /api/brands 200 935 - 15.529 ms
+11-07-26 [info]: GET /api/products 200 3549 - 23.909 ms
+11-07-26 [info]: GET /api/cart 200 711 - 40.600 ms
+11-07-26 [info]: GET /api/cart 304 - - 24.889 ms
+11-07-26 [info]: DELETE /api/cart/6aef38892ba3016461efd4dc 200 359 - 26.844 ms
+11-07-26 [info]: GET /api/cart 200 461 - 21.647 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 26.724 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 26.716 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 25.999 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 25.653 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 16.688 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 21.904 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 20.419 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 20.723 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 23.824 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 21.880 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 20.713 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 21.472 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 12.231 ms
+11-07-26 [info]: PUT /api/cart 200 302 - 10.806 ms
+11-07-26 [info]: PUT /api/cart 200 302 - 25.778 ms
+11-07-26 [info]: PUT /api/cart 200 302 - 11.374 ms
+11-07-26 [info]: PUT /api/cart 200 302 - 19.228 ms
+11-07-26 [info]: PUT /api/cart 200 302 - 19.937 ms
+11-07-26 [info]: PUT /api/cart 200 302 - 21.054 ms
+11-07-26 [info]: PUT /api/cart 200 302 - 20.239 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 11.195 ms
+11-07-26 [info]: PUT /api/cart 200 301 - 12.211 ms
+11-07-26 [info]: MongoDB successfully connected!
+11-07-26 [info]: GET /api/categories 200 1990 - 93.941 ms
+11-07-26 [info]: GET /api/brands 200 935 - 112.647 ms
+11-07-26 [info]: GET /api/products 200 3549 - 277.401 ms
+11-07-26 [info]: GET /api/categories 200 1990 - 17.613 ms
+11-07-26 [info]: GET /api/brands 200 935 - 17.843 ms
+11-07-26 [info]: GET /api/products 200 3549 - 30.901 ms
+11-07-26 [info]: GET /api/cart 200 461 - 64.110 ms
+11-07-26 [info]: GET /api/cart 304 - - 22.203 ms
+11-07-26 [info]: POST /api/api/order 404 153 - 71.290 ms
+11-08-26 [info]: POST /api/api/order 404 153 - 1.577 ms
+11-08-26 [info]: POST /api/api/order 404 153 - 0.889 ms
+11-08-26 [info]: POST /api/order 404 149 - 1.452 ms
+11-08-26 [info]: POST /api/order 404 149 - 0.955 ms
+11-08-26 [info]: POST /api/orders 404 150 - 1.535 ms
+11-08-26 [info]: MongoDB successfully connected!
+11-08-26 [info]: GET /api/categories 200 1990 - 54.941 ms
+11-08-26 [info]: GET /api/brands 200 935 - 73.135 ms
+11-08-26 [info]: GET /api/products 200 3549 - 151.766 ms
+11-08-26 [info]: GET /api/categories 200 1990 - 8.047 ms
+11-08-26 [info]: GET /api/brands 200 935 - 8.509 ms
+11-08-26 [info]: GET /api/products 200 3549 - 14.481 ms
+11-08-26 [info]: GET /api/products/6ae999c02637114afda752af 200 628 - 32.962 ms
+11-08-26 [info]: POST /api/cart 200 448 - 151.822 ms
+11-08-26 [info]: GET /api/cart 200 729 - 27.189 ms
+11-08-26 [info]: GET /api/cart 304 - - 20.165 ms
+11-08-26 [info]: POST /api/orders 201 642 - 44.144 ms
+11-08-26 [info]: GET /api/cart 200 204 - 22.043 ms
+11-08-26 [info]: GET /api/cart 304 - - 15.440 ms
+11-08-26 [info]: GET /api/categories 200 1990 - 22.362 ms
+11-08-26 [info]: GET /api/brands 200 935 - 27.009 ms
+11-08-26 [info]: GET /api/products 200 3549 - 45.270 ms
+11-08-26 [info]: GET /api/categories 200 1990 - 8.913 ms
+11-08-26 [info]: GET /api/brands 200 935 - 9.689 ms
+11-08-26 [info]: GET /api/products 200 3549 - 16.776 ms
+11-08-26 [info]: GET /api/orders/myorders 200 606 - 19.128 ms
+11-08-26 [info]: GET /api/orders/myorders 304 - - 7.393 ms
+11-08-26 [info]: GET /api/orders/myorders 304 - - 6.246 ms
+11-08-26 [info]: GET /api/orders/myorders 304 - - 6.835 ms
+11-08-26 [info]: MongoDB successfully connected!
+11-08-26 [info]: MongoDB successfully connected!
+11-08-26 [info]: MongoDB successfully connected!
+11-08-26 [info]: MongoDB successfully connected!
+11-08-26 [info]: GET /api/categories 200 1990 - 153.987 ms
+11-08-26 [info]: GET /api/brands 200 935 - 213.487 ms
+11-08-26 [info]: GET /api/products 200 3549 - 465.816 ms
+11-08-26 [info]: GET /api/categories 200 1990 - 10.967 ms
+11-08-26 [info]: GET /api/brands 200 935 - 13.742 ms
+11-08-26 [info]: GET /api/products 200 3549 - 22.476 ms
+11-08-26 [info]: GET /api/admin/stats 404 154 - 12.079 ms
+11-08-26 [info]: GET /api/admin/stats 404 154 - 61.641 ms
+11-08-26 [info]: MongoDB successfully connected!
+11-08-26 [info]: GET /api/categories 200 1990 - 25.987 ms
+11-08-26 [info]: GET /api/brands 200 935 - 31.662 ms
+11-08-26 [info]: GET /api/products 200 3549 - 63.031 ms
+11-08-26 [info]: GET /api/categories 200 1990 - 45.312 ms
+11-08-26 [info]: GET /api/brands 200 935 - 49.227 ms
+11-08-26 [info]: GET /api/products 200 3549 - 80.855 ms
+11-08-26 [info]: POST /api/auth/login 200 432 - 286.691 ms
+11-08-26 [info]: GET /api/categories 200 1990 - 7.007 ms
+11-08-26 [info]: GET /api/brands 200 935 - 8.251 ms
+11-08-26 [info]: GET /api/products 200 3549 - 15.524 ms
+11-08-26 [info]: GET /api/categories 200 1990 - 7.849 ms
+11-08-26 [info]: GET /api/brands 200 935 - 8.972 ms
+11-08-26 [info]: GET /api/products 200 3549 - 15.973 ms
+11-08-26 [info]: GET /api/admin/stats 403 61 - 11.011 ms
+11-08-26 [info]: GET /api/admin/stats 403 61 - 4.693 ms
+11-08-26 [info]: GET /api/admin/stats 403 61 - 11.335 ms
+11-08-26 [info]: GET /api/admin/stats 403 61 - 9.006 ms
+11-08-26 [info]: GET /api/admin/stats 403 61 - 7.816 ms
+11-08-26 [info]: GET /api/admin/stats 403 61 - 7.823 ms
+11-08-26 [info]: GET /admin/stats 404 150 - 6.923 ms
+11-08-26 [info]: GET /api/admin/stats 403 61 - 11.024 ms
+11-08-26 [info]: GET /api/admin/stats 403 61 - 9.110 ms
+11-08-26 [info]: GET /api/categories 200 1990 - 24.979 ms
+11-08-26 [info]: GET /api/brands 200 935 - 30.555 ms
+11-08-26 [info]: GET /api/products 200 3549 - 58.874 ms
+11-08-26 [info]: POST /api/auth/login 200 432 - 117.701 ms
+11-08-26 [info]: GET /api/categories 200 1990 - 5.721 ms
+11-08-26 [info]: GET /api/brands 200 935 - 6.123 ms
+11-08-26 [info]: GET /api/products 200 3549 - 9.406 ms
+11-08-26 [info]: GET /api/admin/stats 403 61 - 4.422 ms
+11-08-26 [info]: GET /api/admin/stats 403 61 - 5.500 ms
+11-08-26 [info]: GET /api/admin/stats 403 61 - 10.668 ms
+11-08-26 [info]: GET /api/admin/stats 403 61 - 9.740 ms
+11-08-26 [info]: GET /api/categories 200 1990 - 14.849 ms
+11-08-26 [info]: GET /api/brands 200 935 - 18.053 ms
+11-08-26 [info]: GET /api/products 200 3549 - 28.563 ms
+11-08-26 [info]: POST /api/auth/login 200 432 - 127.781 ms
+11-08-26 [info]: GET /api/categories 200 1990 - 5.985 ms
+11-08-26 [info]: GET /api/brands 200 935 - 6.750 ms
+11-08-26 [info]: GET /api/products 200 3549 - 10.850 ms
+11-08-26 [info]: GET /api/admin/stats 403 61 - 8.979 ms
+11-08-26 [info]: GET /api/admin/stats 403 61 - 8.400 ms
+11-08-26 [info]: GET /api/categories 200 1990 - 13.735 ms
+11-08-26 [info]: GET /api/brands 200 935 - 15.531 ms
+11-08-26 [info]: GET /api/products 200 3549 - 24.867 ms
+11-08-26 [info]: POST /api/auth/register 201 263 - 124.043 ms
+11-08-26 [info]: GET /api/categories 200 1990 - 5.376 ms
+11-08-26 [info]: GET /api/brands 200 935 - 5.776 ms
+11-08-26 [info]: GET /api/products 200 3549 - 9.403 ms
+11-08-26 [info]: GET /api/categories 200 1990 - 5.863 ms
+11-08-26 [info]: GET /api/brands 200 935 - 6.235 ms
+11-08-26 [info]: GET /api/products 200 3549 - 10.310 ms
+11-08-26 [info]: POST /api/auth/login 200 429 - 113.615 ms
+11-08-26 [info]: GET /api/categories 200 1990 - 5.458 ms
+11-08-26 [info]: GET /api/brands 200 935 - 5.852 ms
+11-08-26 [info]: GET /api/products 200 3549 - 9.535 ms
+11-08-26 [info]: MongoDB successfully connected!
+11-08-26 [info]: GET /api/categories 200 1990 - 15.922 ms
+11-08-26 [info]: GET /api/brands 200 935 - 20.279 ms
+11-08-26 [info]: GET /api/products 200 3549 - 40.936 ms
+11-08-26 [info]: GET /api/admin/stats 200 97 - 80.209 ms
+11-08-26 [info]: GET /api/admin/stats 304 - - 67.978 ms
+11-08-26 [info]: MongoDB successfully connected!
+11-08-26 [info]: GET /api/categories 200 1990 - 61.777 ms
+11-08-26 [info]: GET /api/brands 200 935 - 76.618 ms
+11-08-26 [info]: GET /api/products 200 3549 - 159.333 ms
+11-08-26 [info]: GET /api/admin/stats 304 - - 61.014 ms
+11-08-26 [info]: GET /api/admin/stats 304 - - 34.739 ms
+11-08-26 [info]: GET /api/admin/stats 304 - - 41.431 ms
+11-08-26 [info]: GET /api/admin/stats 304 - - 46.405 ms
+11-08-26 [info]: GET /api/products 304 - - 32.092 ms
+11-08-26 [info]: GET /api/products 304 - - 29.275 ms
+11-08-26 [info]: GET /api/products 304 - - 9.281 ms
+11-08-26 [info]: GET /api/products 304 - - 7.744 ms
+11-08-26 [info]: GET /api/products 304 - - 7.968 ms
+11-08-26 [info]: GET /api/products 304 - - 8.103 ms
+11-08-26 [info]: MongoDB successfully connected!
+11-08-26 [info]: GET /api/products 200 5914 - 162.976 ms
+11-08-26 [info]: GET /api/products 304 - - 42.930 ms
+11-08-26 [info]: PUT /api/admin/products/6ae999c02637114afda752ad 200 392 - 69.502 ms
+11-08-26 [info]: GET /api/products 200 5900 - 17.981 ms
+11-08-26 [info]: GET /api/categories 200 1990 - 52.075 ms
+11-08-26 [info]: GET /api/products 304 - - 117.096 ms
+11-08-26 [info]: GET /api/brands 304 - - 220.999 ms
+11-08-26 [info]: GET /api/categories 304 - - 440.914 ms
+11-08-26 [info]: GET /api/brands 304 - - 52.840 ms
+11-08-26 [info]: GET /api/products 304 - - 632.132 ms
+11-08-26 [info]: MongoDB successfully connected!
+11-08-26 [info]: GET /api/categories 304 - - 157.791 ms
+11-08-26 [info]: GET /api/categories 304 - - 44.954 ms
+11-08-26 [error]: 500 - Category.category is not a function - /api/categories - POST - ::1
+11-08-26 [info]: POST /api/categories 500 1412 - 33.684 ms
+11-08-26 [error]: 500 - Category.category is not a function - /api/categories - POST - ::1
+11-08-26 [info]: POST /api/categories 500 1412 - 13.212 ms
+11-08-26 [info]: MongoDB successfully connected!
+11-08-26 [info]: GET /api/categories 304 - - 251.026 ms
+11-08-26 [info]: GET /api/categories 304 - - 38.447 ms
+11-08-26 [error]: 500 - Category validation failed: slug: Path `slug` is required. - /api/categories - POST - ::1
+11-08-26 [info]: POST /api/categories 500 980 - 36.764 ms
+11-08-26 [info]: GET /api/categories 304 - - 20.858 ms
+11-08-26 [info]: GET /api/categories 304 - - 21.538 ms
+11-08-26 [error]: 500 - res.sattus is not a function - /api/categories - POST - ::1
+11-08-26 [info]: POST /api/categories 500 350 - 9.122 ms
+11-08-26 [info]: MongoDB successfully connected!
+11-08-26 [error]: 500 - E11000 duplicate key error collection: astore.categories index: name_1 dup key: { name: "Transport" } - /api/categories - POST - ::1
+11-08-26 [info]: POST /api/categories 500 1579 - 121.974 ms
+11-08-26 [error]: 500 - res.sattus is not a function - /api/categories - POST - ::1
+11-08-26 [info]: POST /api/categories 500 350 - 6.816 ms
+11-08-26 [error]: 500 - E11000 duplicate key error collection: astore.categories index: name_1 dup key: { name: "Viechels" } - /api/categories - POST - ::1
+11-08-26 [info]: POST /api/categories 500 1577 - 23.923 ms
+11-08-26 [info]: GET /api/categories 200 2372 - 73.551 ms
+11-08-26 [info]: GET /api/categories 304 - - 17.520 ms
+11-08-26 [info]: GET /api/brands 304 - - 8.520 ms
+11-08-26 [info]: GET /api/brands 304 - - 4.718 ms
+11-08-26 [error]: 500 - Brand validation failed: slug: slug is required - /api/brands - POST - ::1
+11-08-26 [info]: POST /api/brands 500 951 - 9.156 ms
+11-08-26 [info]: GET /api/categories 304 - - 18.111 ms
+11-08-26 [info]: GET /api/categories 304 - - 19.800 ms
+11-08-26 [info]: GET /api/brands 304 - - 4.827 ms
+11-08-26 [info]: GET /api/brands 304 - - 3.066 ms
+11-08-26 [info]: GET /api/brands 304 - - 4.394 ms
+11-08-26 [info]: GET /api/brands 304 - - 7.244 ms
+11-08-26 [info]: POST /api/brands 201 4634 - 13.908 ms
+11-08-26 [info]: GET /api/brands 200 5508 - 11.698 ms
+11-08-26 [info]: GET /api/categories 304 - - 26.095 ms
+11-08-26 [info]: GET /api/brands 304 - - 28.237 ms
+11-08-26 [info]: GET /api/categories 304 - - 7.491 ms
+11-08-26 [info]: GET /api/brands 304 - - 8.879 ms
+11-08-26 [info]: GET /api/products 304 - - 68.480 ms
+11-08-26 [info]: GET /api/products 304 - - 25.430 ms
+11-09-26 [info]: GET /api/categories 304 - - 20.379 ms
+11-09-26 [info]: GET /api/brands 304 - - 23.308 ms
+11-09-26 [info]: GET /api/products 304 - - 56.174 ms
+11-09-26 [info]: GET /api/categories 304 - - 16.858 ms
+11-09-26 [info]: GET /api/brands 304 - - 21.656 ms
+11-09-26 [info]: GET /api/products 304 - - 102.354 ms
+11-09-26 [info]: POST /api/admin/products 201 394 - 61.328 ms
+11-09-26 [info]: GET /api/categories 304 - - 21.689 ms
+11-09-26 [info]: GET /api/products 200 10357 - 82.969 ms
+11-09-26 [info]: GET /api/brands 304 - - 6.457 ms
+11-09-26 [info]: GET /api/categories 304 - - 14.846 ms
+11-09-26 [info]: GET /api/brands 304 - - 16.494 ms
+11-09-26 [info]: GET /api/products 304 - - 39.276 ms
+11-09-26 [info]: GET /api/categories 304 - - 16.638 ms
+11-09-26 [info]: GET /api/brands 304 - - 17.270 ms
+11-09-26 [info]: GET /api/products 304 - - 44.768 ms
+11-09-26 [info]: POST /api/admin/products 201 399 - 4.506 ms
+11-09-26 [info]: GET /api/categories 304 - - 5.780 ms
+11-09-26 [info]: GET /api/brands 304 - - 6.147 ms
+11-09-26 [info]: GET /api/products 200 14821 - 15.293 ms
+11-09-26 [info]: GET /api/products 304 - - 73.433 ms
+11-09-26 [info]: GET /api/categories 304 - - 22.769 ms
+11-09-26 [info]: GET /api/brands 304 - - 83.657 ms
+11-09-26 [info]: GET /api/categories 304 - - 81.156 ms
+11-09-26 [info]: GET /api/brands 304 - - 92.481 ms
+11-09-26 [info]: GET /api/products 304 - - 179.225 ms
+11-09-26 [info]: GET /api/categories 304 - - 43.775 ms
+11-09-26 [info]: GET /api/brands 304 - - 45.576 ms
+11-09-26 [info]: GET /api/products 304 - - 115.835 ms
+11-09-26 [info]: GET /api/categories 304 - - 46.674 ms
+11-09-26 [info]: GET /api/brands 304 - - 46.397 ms
+11-09-26 [info]: GET /api/products 304 - - 67.095 ms
+11-09-26 [info]: DELETE /api/admin/products/6ae999c02637114afda752ae 200 56 - 11.407 ms
+11-09-26 [info]: GET /api/categories 304 - - 9.755 ms
+11-09-26 [info]: GET /api/brands 304 - - 5.004 ms
+11-09-26 [info]: GET /api/products 200 14833 - 25.293 ms
+11-09-26 [info]: GET /api/products?page=1&limit=10 200 14833 - 43.010 ms
+11-09-26 [info]: GET /api/categories 304 - - 22.446 ms
+11-09-26 [info]: GET /api/brands 304 - - 32.874 ms
+11-09-26 [info]: GET /api/categories 304 - - 43.362 ms
+11-09-26 [info]: GET /api/brands 304 - - 49.348 ms
+11-09-26 [info]: GET /api/products?page=1&limit=10 304 - - 138.544 ms
+11-09-26 [info]: GET /api/categories 304 - - 21.471 ms
+11-09-26 [info]: GET /api/brands 304 - - 22.692 ms
+11-09-26 [info]: GET /api/products?page=2&limit=10 200 689 - 45.557 ms
+11-09-26 [info]: GET /api/categories 304 - - 12.137 ms
+11-09-26 [info]: GET /api/brands 304 - - 20.525 ms
+11-09-26 [info]: GET /api/products?page=1&limit=10 304 - - 39.694 ms
+11-09-26 [info]: POST /api/admin/products 201 407 - 4.767 ms
+11-09-26 [info]: GET /api/categories 304 - - 3.169 ms
+11-09-26 [info]: GET /api/brands 304 - - 4.505 ms
+11-09-26 [info]: GET /api/products?page=1&limit=10 200 14831 - 12.860 ms
+11-09-26 [info]: GET /api/admin/user 404 153 - 13.879 ms
+11-09-26 [info]: GET /api/admin/user 404 153 - 3.163 ms
+11-09-26 [info]: GET /api/admin/user 404 153 - 2.796 ms
+11-09-26 [info]: GET /api/admin/user 404 153 - 2.422 ms
+11-09-26 [info]: MongoDB successfully connected!
+11-09-26 [info]: GET /api/admin/user 200 1562 - 202.874 ms
+11-09-26 [info]: GET /api/admin/user 304 - - 41.795 ms
+11-09-26 [error]: 500 - Cannot populate path `items.products` because it is not in your schema. Set the `strictPopulate` option to false to override. - /api/admin/orders - GET - ::1
+11-09-26 [info]: GET /api/admin/orders 500 1279 - 156.621 ms
+11-09-26 [error]: 500 - Cannot populate path `items.products` because it is not in your schema. Set the `strictPopulate` option to false to override. - /api/admin/orders - GET - ::1
+11-09-26 [info]: GET /api/admin/orders 500 1279 - 232.391 ms
+11-09-26 [info]: GET /api/orders 200 2132 - 43.334 ms
+11-09-26 [info]: GET /api/orders 304 - - 46.495 ms
+11-09-26 [info]: PUT /api/orders/6aef7778bc8ed2529ed98455 404 174 - 48.817 ms
+11-09-26 [info]: PUT /api/orders/6aef7778bc8ed2529ed98455 404 174 - 1.043 ms
+11-09-26 [info]: GET /api/orders 304 - - 39.697 ms
+11-09-26 [info]: GET /api/orders 304 - - 39.248 ms
+11-09-26 [info]: PUT /api/orders/6aef7778bc8ed2529ed98455/status 200 651 - 46.011 ms
+11-09-26 [info]: PUT /api/orders/6aef7778bc8ed2529ed98455/status 200 691 - 15.631 ms
+11-09-26 [error]: 500 - Order validation failed: shippingAddress.country: Path `shippingAddress.country` is required., shippingAddress.postalCode: Path `shippingAddress.postalCode` is required., shippingAddress.city: Path `shippingAddress.city` is required., shippingAddress.address: Path `shippingAddress.address` is required., user: Path `user` is required. - /api/orders/6adcee05372e7ea93c65f05d/status - PUT - ::1
+11-09-26 [info]: PUT /api/orders/6adcee05372e7ea93c65f05d/status 500 1385 - 6.023 ms
+11-09-26 [error]: 500 - Order validation failed: shippingAddress.country: Path `shippingAddress.country` is required., shippingAddress.postalCode: Path `shippingAddress.postalCode` is required., shippingAddress.city: Path `shippingAddress.city` is required., shippingAddress.address: Path `shippingAddress.address` is required., user: Path `user` is required. - /api/orders/6adcee05372e7ea93c65f05d/status - PUT - ::1
+11-09-26 [info]: PUT /api/orders/6adcee05372e7ea93c65f05d/status 500 1385 - 7.233 ms
+11-09-26 [info]: GET /api/categories 200 2372 - 18.204 ms
+11-09-26 [info]: GET /api/brands 200 5508 - 21.199 ms
+11-09-26 [info]: GET /api/products 200 14831 - 44.052 ms
+11-09-26 [info]: GET /api/products/6af0cf2f5f1d147b0a8c9f6b 200 5070 - 13.885 ms
+11-09-26 [info]: POST /api/cart 200 360 - 21.595 ms
+11-09-26 [info]: GET /api/cart 200 464 - 14.004 ms
+11-09-26 [info]: GET /api/cart 304 - - 10.268 ms
+11-09-26 [info]: POST /api/orders 201 552 - 12.757 ms
+11-09-26 [info]: GET /api/orders/myorders 200 516 - 9.007 ms
+11-09-26 [info]: GET /api/orders/myorders 304 - - 10.895 ms
+11-09-26 [info]: GET /api/categories 200 2372 - 59.105 ms
+11-09-26 [info]: GET /api/brands 200 5508 - 68.825 ms
+11-09-26 [info]: GET /api/products 200 14831 - 166.576 ms
+11-09-26 [info]: GET /api/orders 200 2708 - 30.235 ms
+11-09-26 [info]: GET /api/orders 304 - - 32.881 ms
+11-09-26 [info]: PUT /api/orders/6af0e112714264ea91bea1d5/status 200 601 - 6.560 ms
+11-09-26 [info]: GET /api/orders/myorders 200 556 - 8.081 ms
+11-09-26 [info]: GET /api/orders/myorders 304 - - 9.802 ms
+11-09-26 [error]: 500 - Order validation failed: orderStatus: `Completed` is not a valid enum value for path `orderStatus`. - /api/orders/6af0e112714264ea91bea1d5/status - PUT - ::1
+11-09-26 [info]: PUT /api/orders/6af0e112714264ea91bea1d5/status 500 913 - 7.040 ms
+11-09-26 [info]: PUT /api/orders/6aef7778bc8ed2529ed98455/status 200 691 - 7.086 ms
+11-09-26 [info]: PUT /api/orders/6aef7778bc8ed2529ed98455/status 200 691 - 6.617 ms
+11-09-26 [error]: 500 - Order validation failed: shippingAddress.country: Path `shippingAddress.country` is required., shippingAddress.postalCode: Path `shippingAddress.postalCode` is required., shippingAddress.city: Path `shippingAddress.city` is required., shippingAddress.address: Path `shippingAddress.address` is required., user: Path `user` is required. - /api/orders/6adcee05372e7ea93c65f05d/status - PUT - ::1
+11-09-26 [info]: PUT /api/orders/6adcee05372e7ea93c65f05d/status 500 1385 - 5.168 ms
+11-09-26 [error]: 500 - Cannot populate path `items.products` because it is not in your schema. Set the `strictPopulate` option to false to override. - /api/admin/orders - GET - ::1
+11-09-26 [info]: GET /api/admin/orders 500 1279 - 54.078 ms
+11-09-26 [error]: 500 - Cannot populate path `items.products` because it is not in your schema. Set the `strictPopulate` option to false to override. - /api/admin/orders - GET - ::1
+11-09-26 [info]: GET /api/admin/orders 500 1279 - 46.966 ms
+11-09-26 [info]: GET /api/order 404 148 - 8.013 ms
+11-09-26 [info]: GET /api/order 404 148 - 2.452 ms
+11-09-26 [info]: GET /api/orders 200 2748 - 41.275 ms
+11-09-26 [info]: GET /api/orders 304 - - 37.575 ms
+11-09-26 [info]: DELETE /api/admin/orders/6adcee05372e7ea93c65f05d 404 183 - 2.686 ms
+11-09-26 [info]: GET /api/orders 304 - - 32.606 ms
+11-09-26 [info]: GET /api/orders 304 - - 33.365 ms
+11-09-26 [info]: DELETE /api/orders/6adcee05372e7ea93c65f05d 404 177 - 1.453 ms
+11-09-26 [info]: MongoDB successfully connected!
+11-09-26 [info]: GET /api/orders 304 - - 291.676 ms
+11-09-26 [info]: GET /api/orders 304 - - 51.295 ms
+11-09-26 [info]: DELETE /api/orders/6adcee05372e7ea93c65f05d 200 63 - 34.718 ms
+11-09-26 [info]: DELETE /api/orders/6adbd1743a6a9875a7b3a553 200 63 - 16.909 ms
+11-09-26 [info]: DELETE /api/orders/6adb08e18d03c46871821632 200 63 - 17.384 ms
+11-09-26 [info]: PUT /api/orders/6af0e112714264ea91bea1d5/status 200 601 - 143.104 ms
+11-09-26 [info]: PUT /api/orders/6aef7778bc8ed2529ed98455/status 200 691 - 26.471 ms
+11-09-26 [info]: GET /api/orders 200 1285 - 40.964 ms
+11-09-26 [info]: GET /api/orders 304 - - 34.299 ms
+11-09-26 [info]: PUT /api/orders/6af0e112714264ea91bea1d5/status 200 599 - 16.881 ms
+11-09-26 [info]: PUT /api/orders/6af0e112714264ea91bea1d5/status 200 601 - 25.354 ms

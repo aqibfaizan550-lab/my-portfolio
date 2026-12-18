@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+}
+
+.form {
+    max-width: 600px;
+}
+
+input,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 6px;
+}
+
+.error {
+    color: #b00020;
+    height: 16px;
+}
+
+.hidden {
+    display: none;
+}
+
+#success {
+    color: green;
+    margin-top: 10px;
+}

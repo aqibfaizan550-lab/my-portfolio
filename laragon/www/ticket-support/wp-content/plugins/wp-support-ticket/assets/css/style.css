@@ -1,0 +1,56 @@
+/* Frontend Form Styling */
+#wp-st-form {
+    max-width: 500px;
+    margin: 20px 0;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+}
+
+#wp-st-form p {
+    margin-bottom: 15px;
+}
+
+#wp-st-form label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+#wp-st-form input[type="text"],
+#wp-st-form input[type="email"],
+#wp-st-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+#wp-st-form button[type="submit"] {
+    background-color: #0073aa;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s ease-in-out;
+}
+
+#wp-st-form button[type="submit"]:hover {
+    background-color: #005177;
+}
+
+#wp-st-message {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* Admin Table Customization */
+.wp-list-table select.wp-st-status-change {
+    padding: 2px 6px;
+    border-radius: 4px;
+}

@@ -1,0 +1,2 @@
+﻿<?php include "guard.php"; ?>
+<?php require '../dbc.php';  $title = mysqli_real_escape_string($connection, $_POST['title']); $paragraph = mysqli_real_escape_string($connection, $_POST['Paragraph']);   $query = "INSERT INTO header_content (title, paragraph) VALUES ('$title', '$paragraph')";  if(mysqli_query($connection, $query)){     header("Location: ../index.php"); } else {     echo "Error: " . mysqli_error($connection); } ?>

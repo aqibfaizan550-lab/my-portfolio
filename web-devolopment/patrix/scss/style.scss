@@ -1,0 +1,21 @@
+
+
+@use 'custom';
+
+// IMPORT ALL COMPONENTS
+@use 'component/animation';
+@use 'component/button';
+@use 'component/mixins';
+@use 'component/typography';
+
+// IMPORT ALL SECTIONS
+@use 'section/navbar';
+@use 'section/intro-section';
+@use 'section/companies';
+@use 'section/services';
+@use 'section/testimonials';
+@use 'section/faq';
+@use 'section/portfolio';
+@use 'section/get-started';
+@use 'section/footer';
+

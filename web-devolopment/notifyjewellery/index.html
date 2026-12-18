@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Notify Jewellery</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/tailwind.config.js"></script>
+
+</head>
+
+
+    
+<body class="bg-dark text-white font-poppins overflow-x-hidden">
+
+    <!-- begin Navbar here -->
+    <nav id="navbar" class="fixed w-full px-6 py-6 md:px-16 flex justify-between items-center z-50 transition-all duration-300">
+        <div class="text-2xl font-playfair font-bold tracking-widest text-gold-400">Notify Jewellery</div>
+        
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest font-medium">
+            <a href="#" class="hover:text-gold-400 transition-colors">Home</a>
+            <a href="#" class="hover:text-gold-400 transition-colors">Collections</a>
+            <a href="#" class="hover:text-gold-400 transition-colors">Shop</a>
+            <a href="#" class="hover:text-gold-400 transition-colors">Testimonials</a>
+        </div>
+
+        <!-- Icons & Hamburger Button -->
+        <div class="flex space-x-5 items-center">
+            <i data-lucide="search" class="w-5 h-5 cursor-pointer hover:text-gold-400 transition-colors"></i>
+            <i data-lucide="shopping-bag" class="w-5 h-5 cursor-pointer hover:text-gold-400 transition-colors"></i>
+            <button id="menu-btn" class="md:hidden">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-black/95 p-6 flex-col space-y-4 text-center md:hidden border-t border-gold-400/20">
+            <a href="#" class="block hover:text-gold-400 transition-colors">Home</a>
+            <a href="#" class="block hover:text-gold-400 transition-colors">Collections</a>
+            <a href="#" class="block hover:text-gold-400 transition-colors">Shop</a>
+            <a href="#" class="block hover:text-gold-400 transition-colors">Testimonials</a>
+        </div>
+    </nav>
+
+     <seciton class="h-screen hero-gradient flex justify-center text-center items-center px-4">
+        <div data-aos="fade-up" data-aos-duration="1500">
+            <span class="uppercase tracking-[0.5rem] text-gold-200 text-sm mb-4 block">New Collection 2026</span>
+                <h1 class="font-playfair text-5xl md:text-8xl mb-6">
+                    Elegance in <br>
+                    <span class="text-gold-400">Every Detail</span>
+                </h1>
+                <p class="max-w-md mx-auto text-gray-300 mb-10 font-light leading-relaxed">
+                    Experience the artistry of hand-crafted excellence. 
+                    Our pieces are designed to be as unique as the moments 
+                    they celebrate.
+                </p>
+                <a href="#shop" class="inline-block border border-gold-400 px-10 py-4 text-sm uppercase tracking-widest hover:bg-gold-400 hover:text-black transition-all duration-500">
+                    Shop Collection
+                </a>
+        </div>
+     </seciton>
+
+
+     <section id="collections" class="bg-[#0f0f0f] py-24 px-6 md:px-16">
+        <div class="flex justify-between items-end mb-16">
+            <div>
+                <h2 class="font-playfair text-4xl mb-2" data-aos="fade-right">The Collections</h2>
+                <div class="h-1 w-20 bg-gold-400"></div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+            <!-- Necklace start -->
+             <div class="group relative overflow-hidden h-[400px] cursor-pointer" data-aos="zoom-in" data-aos-delay="100">
+                <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&q=80&w=600" alt="Necklaces">
+                <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all"></div>
+                <div class="absolute  bottom-8 left-8">
+                    <h3 class="font-playfair text-2xl">Necklace</h3>
+                    <p class="text-gold-400 text-sm uppercase tracking-widest">Explore</p>
+                </div>
+             </div>
+            <!-- Necklace end -->
+      
+            <!-- Rings start -->
+             <div class="group relative overflow-hidden h-[400px] cursor-pointer" data-aos="zoom-in" data-aos-delay="100">
+                <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&q=80&w=600" alt="Necklaces">
+                <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all"></div>
+                <div class="absolute  bottom-8 left-8">
+                    <h3 class="font-playfair text-2xl">Necklace</h3>
+                    <p class="text-gold-400 text-sm uppercase tracking-widest">Explore</p>
+                </div>
+             </div>
+            <!-- Rings end -->
+      
+            <!-- Earrings start -->
+             <div class="group relative overflow-hidden h-[400px] cursor-pointer" data-aos="zoom-in" data-aos-delay="100">
+                <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&q=80&w=600" alt="Necklaces">
+                <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all"></div>
+                <div class="absolute  bottom-8 left-8">
+                    <h3 class="font-playfair text-2xl">Necklace</h3>
+                    <p class="text-gold-400 text-sm uppercase tracking-widest">Explore</p>
+                </div>
+             </div>
+            <!-- Earrings end -->
+      
+            <!-- Bracelets start -->
+             <div class="group relative overflow-hidden h-[400px] cursor-pointer" data-aos="zoom-in" data-aos-delay="100">
+                <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&q=80&w=600" alt="Necklaces">
+                <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all"></div>
+                <div class="absolute  bottom-8 left-8">
+                    <h3 class="font-playfair text-2xl">Necklace</h3>
+                    <p class="text-gold-400 text-sm uppercase tracking-widest">Explore</p>
+                </div>
+             </div>
+            <!-- Bracelets end -->
+        </div>
+
+     </section>
+
+     <section id="shop" class="py-24 px-6 md:px-16">
+        <h2 class="font-playfair text-4xl text-center mb-5" data-aos="fade-up">Timeless Best Sellers</h2>
+        <div class="h-1 w-20 bg-gold-400 mx-auto mb-16" data-aos="fade-up"></div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <!-- product diamond start -->
+            <div class="group" data-aos="fade-up" data-aos-delay="100">
+                <div class="relative bg-[#1a1a1a] p-4 rounded-sm overflow-hidden">
+                    <img class="w-full h-80 object-contain group-hover:scale-105 transition duration-500" src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&q=80&w=600">
+                    <button class="absolute bottom-0 left-0 w-full bg-gold-400 text-black py-4 translate-y-full group-hover:translate-y-0 transition-transform duration-300 font-bold uppercase text-xs tracking-widest" >Add to Cart</button>
+                </div>
+                <div class="mt-6 flex justify-between items-start">
+                    <div>
+                        <h4 class="font-playfair text-xl">Diamond Halo Studs</h4>
+                        <p class="text-gray-400 text-sm">18k White Gold</p>
+                    </div>
+                    <span class="text-gold-400 font-medium">$1,250</span>
+                </div>
+            </div>
+            <!-- product diamond end -->
+            <!-- product gold ring start -->
+             <div class="group" data-aos="fade-up" data-aos-delay="100">
+                <div class="relative bg-[#1a1a1a] p-4 rounded-sm overflow-hidden">
+                    <img class="w-full h-80 object-contain group-hover:scale-105 transition duration-500" src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&q=80&w=600">
+                    <button class="absolute bottom-0 left-0 w-full bg-gold-400 text-black py-4 translate-y-full group-hover:translate-y-0 transition-transform duration-300 font-bold uppercase text-xs tracking-widest" >Add to Cart</button>
+                </div>
+                <div class="mt-6 flex justify-between items-start">
+                    <div>
+                        <h4 class="font-playfair text-xl">Diamond Halo Studs</h4>
+                        <p class="text-gray-400 text-sm">18k White Gold</p>
+                    </div>
+                    <span class="text-gold-400 font-medium">$1,250</span>
+                </div>
+            </div>
+            <!-- product gold ring end -->
+            <!-- product pearl necklace start -->
+             <div class="group" data-aos="fade-up" data-aos-delay="100">
+                <div class="relative bg-[#1a1a1a] p-4 rounded-sm overflow-hidden">
+                    <img class="w-full h-80 object-contain group-hover:scale-105 transition duration-500" src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&q=80&w=600">
+                    <button class="absolute bottom-0 left-0 w-full bg-gold-400 text-black py-4 translate-y-full group-hover:translate-y-0 transition-transform duration-300 font-bold uppercase text-xs tracking-widest" >Add to Cart</button>
+                </div>
+                <div class="mt-6 flex justify-between items-start">
+                    <div>
+                        <h4 class="font-playfair text-xl">Diamond Halo Studs</h4>
+                        <p class="text-gray-400 text-sm">18k White Gold</p>
+                    </div>
+                    <span class="text-gold-400 font-medium">$1,250</span>
+                </div>
+            </div>
+             <!-- product pearl necklace end -->
+
+        </div>          
+        </div>
+     </section>
+
+      <section class="py-20 px-6 md:px-16">
+        <div class="glass p-12 rounded-lg border-gold-400/20 text-center relative overflow-hidden">
+            <div class="relative z-10">
+                <h2 class="font-playfair text-3xl md:text-5xl mb-6 text-gold-400">
+                    Exclusive Seasonal Offer
+                </h2>
+                <p class="text-xl mb-8">Get 20% off on our Wedding Collection</p>
+                <div class="flex justify-center space-x-4 md:space-x-10 mb-10">
+                    <div class="text-center"> 
+                        <span id="days" class="text-4xl font-bold text-gold-400">00</span>
+                        <span class="text-xs uppercase tracking-widest text-gray-400">Days</span>
+                    </div>
+                    <div class="text-center">
+                        <span id="hours" class="text-4xl font-bold text-gold-400">00</span>
+                        <span class="text-xs uppercase tracking-widest text-gray-400">Hours</span>
+                    </div>
+                    <div class="text-center">
+                        <span id="minutes" class="text-4xl font-bold text-gold-400">00</span>
+                        <span class="text-xs uppercase tracking-widest text-gray-400">Minutes</span>
+                    </div>
+                </div>
+                <button class="bg-gold-400 text-black px-12 py-4 font-bold uppercase text-sm tracking-widest hover:scale-105 transition-transform">
+                    Claim Offer
+                </button>
+            </div>
+        </div>
+      </section>
+
+    <section class="py-20 px-6 md:px-16">
+        <h2 class="font-playfair text-4xl text-center mb-5" data-aos="fade-up">What Our Clients Say</h2>
+        <div class="h-1 w-20 bg-gold-400 mx-auto mb-16" data-aos="fade-up"></div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <!-- testimonial 1 start -->
+             <div class="glass p-8 rounded-lg border-gold-400/20" data-aos="fade-up" data-aos-delay="100">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 rounded-full bg-gold-400 flex items-center justify-center mr-4">
+                        <img class="w-full h-full object-cover rounded-full" src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&q=80&w=600" alt="Testimonial Client 1">
+                    </div>
+                    <div>
+                        <h4 class="font-playfair text-xl">Amelia Thompson</h4>
+                        <div class="flex text-gold-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-gray-400">
+                    "Absolutely stunning craftsmanship! The ring I purchased is even more beautiful in
+                    person. Highly recommend!"
+                </p>
+             </div>
+            <!-- testimonial 1 end -->
+            <!-- testimonial 2 start -->
+             <div class="glass p-8 rounded-lg border-gold-400/20" data-aos="fade-up" data-aos-delay="200">
+        <div class="flex items-center mb-4">
+          <div class="w-12 h-12 rounded-full bg-gold-400 flex items-center justify-center mr-4">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=600"
+              alt="Testimonial" class="w-full h-full object-cover rounded-full" />
+          </div>
+          <div>
+            <h4 class="font-playfair text-xl">Benjamin Carter</h4>
+            <div class="flex text-gold-400">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+        <p class="text-gray-400">
+          "The customer service was exceptional. They helped me find the perfect necklace for my
+          anniversary."
+        </p>
+      </div>
+            <!-- testimonial 2 end -->
+            <!-- testimonial 3 start -->
+            <div class="glass p-8 rounded-lg border-gold-400/20" data-aos="fade-up" data-aos-delay="300">
+        <div class="flex items-center mb-4">
+          <div class="w-12 h-12 rounded-full bg-gold-400 flex items-center justify-center mr-4">
+            <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&q=80&w=600"
+              alt="Testimonial" class="w-full h-full object-cover rounded-full" />
+          </div>
+          <div>
+            <h4 class="font-playfair text-xl">Charlotte Davis</h4>
+            <div class="flex text-gold-400">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+        <p class="text-gray-400">
+          "Fast shipping and beautiful packaging. The earrings arrived safely and are gorgeous!"
+        </p>
+      </div>
+            <!-- testimonial 3 end -->
+        </div>
+    </section>
+
+     <footer class="bg-[#1a1a1a] py-16 px-6 md:px-16">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+            <!-- footer 1 start -->
+             <div class="md:col-span-1">
+                <h4 class="font-playfair text-2xl mb-6">Notify Jewels</h4>
+                <p class="text-gray-400 mb-6">Exquisite jewellery crafted with love and care.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-gold-400 transition-colors"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-gold-400 transition-colors"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-gold-400 transition-colors"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-gold-400 transition-colors"><i class="fab fa-pinterest"></i></a>
+                </div>
+             </div>
+            <!-- footer 1 end -->
+            <!-- footer 2 start -->
+             <div class="md:col-span-1">
+                <h4 class="font-playfair text-xl mb-6">Shop</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-400 hover:text-gold-400 transition-colors">Rings</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-gold-400 transition-colors">Necklaces</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-gold-400 transition-colors">Earrings</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-gold-400 transition-colors">Bracelets</a></li>
+                </ul>
+             </div>
+            <!-- footer 2 end -->
+            <!-- footer 3 start -->
+             <div class="md:col-span-1">
+                <h4 class="font-playfair text-xl mb-6">About</h4>
+                <ul class="space-y-2">
+                    <li><a href="#" class="text-gray-400 hover:text-gold-400 transition-colors">Our Story</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-gold-400 transition-colors">Shipping</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-gold-400 transition-colors">FAQ</a></li>
+                    <li><a href="#" class="text-gray-400 hover:text-gold-400 transition-colors">Contact Us</a></li>
+                </ul>
+             </div>
+            <!-- footer 3 end -->
+            <!-- footer 4 start -->
+             <div class="md:col-span-1">
+                <h4 class="font-playfair text-xl mb-6">Newsletter</h4>
+                <p class="text-gray-400 mb-4">Get exclusive offers and updates</p>
+                <form>
+                    <input class="w-full bg-white/10 border border-white/20 p-3 rounded-sm mb-4 focus:outline-none focus:border-gold-400" type="email" placeholder="Your email" />
+                    <button class="w-full bg-gold-400 text-black py-3 font-bold uppercase text-sm tracking-widest hover:scale-105 transition-transform">Subscribe</button>
+                </form>
+             </div>
+            <!-- footer 4 end -->
+        </div>
+        <div class="border-t border-white/10 mt-12 pt-8 text-center">
+            <p class="text-gray-400 text-sm">&copy; 2026 Notify Jewellery. All rights reserved.</p>
+        </div>
+     </footer>
+
+     
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    </body>
+</html>

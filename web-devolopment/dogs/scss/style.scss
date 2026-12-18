@@ -1,0 +1,19 @@
+@use 'custom';
+
+// IMPORT ALL COMPONENTS
+@use 'component/animation';
+@use 'component/button';
+@use 'component/mixins';
+@use 'component/typo';
+
+// IMPORT ALL SECTIONS
+@use 'section/navbar';
+@use 'section/hero';
+@use 'section/about';
+@use 'section/services';
+@use 'section/team';
+@use 'section/counter';
+@use 'section/recent-posts';
+@use 'section/footer';
+
+@import "../node_modules/bootstrap/scss/bootstrap.scss";

@@ -1,0 +1,85 @@
+
+@use '../custom' as *;
+@use '../component/mixins' as *;
+
+.footer{
+    padding-top: 1rem;
+    background-color: $footer;
+}
+.contact-box{
+    position: relative;
+    &__icon{
+        width: 2rem;
+        padding-top: 0.5rem;
+    }
+    &__info{
+        padding: 0.4rem;
+        font-weight: 600;
+        &--title{
+            color: $white;
+            text-decoration: none;
+            font-size: 1rem;
+        }
+        &--subttile{
+            font-size: 0.8rem;
+            color: $gray-600;
+        }
+    }
+}
+.footer-sm{
+    a{
+        color: $white;
+        i{
+            font-size: 1.5rem;
+        }
+        &:hover{
+            color: $primary;
+        }
+
+    }
+}
+.company-list{
+    display: block;
+    list-style-type: none;
+    position: relative;
+    li{
+        margin-bottom: 0.5rem;
+        text-decoration: none;
+    
+        a{
+            color: $white;
+            text-decoration: none;
+            &:hover{
+                color: $primary;
+            }
+        }
+    }
+}
+.footer-bottom{
+    background-color: $black;
+    &__copyrights{
+        color: $gray-300;
+        font-weight: 400;
+        a{
+            color: $gray-300;
+            text-decoration: none;
+            &:hover{
+                color: $primary;
+                text-decoration: none;
+            }
+        }
+    }
+}
+.back-to-top{
+    position: fixed;
+    right: 1.875rem;
+    bottom: 1.875rem;
+    width: 3rem;
+    height: 3rem;
+    z-index: 9999;
+    i{
+        color: $white;
+        font-size: 1rem;
+        @include absoluteCenter;
+    }
+}

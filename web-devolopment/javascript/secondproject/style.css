@@ -1,0 +1,52 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: lightblue;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height: 100vh;
+}
+
+.container{
+    width: 350px;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.score{
+    color: blue;
+    text-align: end;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.question{
+    font-size: 2rem;
+    padding: 10px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+input{
+    width: 90%;
+    padding: 10px;
+    font-size: 1.5rem;
+}
+button{
+    width: 40%;
+    padding: 10px;
+    font-size: 1.2rem;
+    margin-top: 10px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}

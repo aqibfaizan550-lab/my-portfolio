@@ -1,0 +1,20 @@
+{
+  "name": "freebie",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "compile-sass": "sass --watch scss:assets/css"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "sass": "^1.58.3"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.1.0",
+    "autoprefixer": "^10.4.23",
+    "bootstrap": "^5.0.2",
+    "postcss-cli": "^11.0.1"
+  }
+}

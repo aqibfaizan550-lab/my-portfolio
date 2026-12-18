@@ -1,0 +1,44 @@
+
+
+@use '../custom' as *;
+@use '../component/mixins' as *;
+
+.intro-section {
+    @include gradient;
+    padding: 10rem 0 0 0;
+    width: 100%;
+    height: 100%;
+}
+
+.intros {
+    .video-box {
+        position: relative;
+        a {
+            @include absoluteCenter;
+            span {
+                i {
+                    font-size: 6rem;
+                    color: $secondary;
+                }
+            }
+        }
+    }
+}
+
+.border-animation {
+    border: 0.55rem solid $white;
+    position: absolute;
+    top: 0;
+    left: 12px;
+    width: 6rem;
+    height: 6rem;
+    border-radius: 50%;
+    animation: pulse-border 1.5s linear infinite;
+    
+    &--border-1 {
+        animation-delay: 1.5s;
+    }
+    &--border-2 {
+        animation-delay: 1.2s;
+    }
+}

@@ -1,0 +1,21 @@
+.companies {
+  background: #fff;
+
+  h2 {
+    color: #202124;
+    font-weight: 400;
+    margin-top: 7rem;
+  }
+
+  .company-logo {
+    max-height: 45px;      // 👈 size control (Google style)
+    max-width: 100%;
+    opacity: 0.8;          // thora soft look
+    transition: opacity 0.2s ease;
+  }
+
+  .company-logo:hover {
+    opacity: 1;
+    filter: grayscale(80%);
+  }
+}

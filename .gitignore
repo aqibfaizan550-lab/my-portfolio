@@ -1,0 +1,16 @@
+# Pehle is directory mein sab kuch ignore karein
+/*
+
+# .gitignore, laragon, aur webdevelopment ko allow karein
+!.gitignore
+!laragon/
+!web-devolopment/
+
+# laragon ke andar baqi sab ignore karein, sirf www rakhein
+/laragon/*
+!/laragon/www/
+
+# Dono folders ke andar se unwanted folders har jagah se ignore karein
+**/node_modules/
+**/wp-admin/
+**/wp-includes/

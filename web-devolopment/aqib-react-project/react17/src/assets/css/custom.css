@@ -1,0 +1,558 @@
+/* Top Navigation styles (home-page) */
+.navTitle {
+    font-family: 'Montserrat', sans-serif;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 30px;
+}
+
+.navTitleScroll {
+    font-family: 'Montserrat', sans-serif;
+    color: #051b35 !important;
+    font-weight: 700;
+    font-size: 30px;
+}
+
+.navBackground {
+    background-color: rgba(00, 00, 00, 0.0) !important;
+    -webkit-transition: background-color 400ms linear;
+    -moz-transition: background-color 400ms linear;
+    -o-transition: background-color 400ms linear;
+    transition: background-color 400ms linear;
+}
+
+.navBackgroundScroll {
+    background-color: #ffffff !important;
+    -webkit-transition: background-color 400ms linear;
+    -moz-transition: background-color 400ms linear;
+    -o-transition: background-color 400ms linear;
+    transition: background-color 400ms linear;
+}
+
+.navItem {
+    text-decoration: none !important;
+    font-family: 'Montserrat', sans-serif;
+    color: #ffffff ;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.navItemScroll {
+    text-decoration: none !important;
+    font-family: 'Montserrat', sans-serif;
+    color: #000000 ;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+/* Top Navigation styles (home-page) */
+
+/* Top Banner styles (home-page) */
+.topFixedBanner {
+    background-image: url("../images/banner.jpg");
+    min-height: 550px;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.topBannerOverlay {
+    position: absolute;
+    min-height: 550px;
+    width: 100%;
+    background: rgb(0, 0, 0, 0.7);
+}
+
+.topContent {
+    margin-top: 10em;
+}
+
+.topTitle {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 48px;
+}
+
+.topSubTitle {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 22px;
+}
+
+/* Top Banner styles (home-page) */
+
+/* Welcome styles (home-page) */
+.intro-area-inner {
+    background: #fff;
+    box-shadow: 0 0 30px rgb(0 0 0 / 7%);
+    padding: 50px 0 0;
+    border-radius: 8px;
+}
+
+.intro-area--top {
+    position: relative;
+    margin-top: -70px;
+    z-index: 2;
+}
+
+.section-title {
+    margin-bottom: 45px;
+    position: relative;
+}
+
+.section-title .sub-title {
+    font-weight: 500;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 0;
+}
+
+.section-title .sub-title.double-line:before {
+    content: "";
+    position: absolute;
+    left: -50px;
+    top: 10px;
+    height: 2px;
+    width: 40px;
+    background: #051b35;
+}
+
+.section-title .sub-title.double-line:after {
+    content: "";
+    position: absolute;
+    right: -50px;
+    top: 10px;
+    height: 2px;
+    width: 40px;
+    background: #051b35;
+}
+
+.maintitle {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #051b35;
+    font-size: 40px;
+}
+
+.bg-base {
+    background: #fdc800;
+}
+
+.intro-footer {
+    padding: 30px 30px 10px;
+    border-radius: 0 0 7px 7px;
+}
+
+.sideImg {
+    margin-top: -15px;
+}
+
+.homeIntro {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #051b35;
+    font-size: 16px;
+
+}
+
+/* Welcome styles (home-page) */
+
+
+
+
+
+
+
+/* Services Styles (home-page) */
+.serviceMainTitle {
+    color: #051b35;
+    margin-top: 5rem;
+    margin-bottom: 3rem;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 28px;
+}
+
+.bottom {
+    background: #051b35;
+    height: 3px;
+    width: 100px;
+    margin: -1.9rem auto 0;
+    margin-bottom: 3rem;
+    padding-top: 0.2rem;
+}
+
+.serviceIcon {
+    height: 80px;
+    width: 80px;
+}
+
+.serviceCard {
+    margin: 5px 5px 5px 5px;
+    box-shadow: 0 0 8px 0 rgb(4, 55, 105, 0.2);
+    padding: 60px 30px 60px 30px;
+    height: 22rem;
+}
+
+.serviceCard:hover {
+    box-shadow: 0 0 18px 0 rgb(4, 55, 105, 0.2);
+}
+
+.serviceName {
+    color: #051b35;
+    margin-top: 1rem;
+    font-family: "Raleway", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.serviceDescription {
+    color: #505050;
+    margin-top: 1rem;
+    font-family: "Raleway", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+/* Services Styles (home-page) */
+
+/* Courses Styles (home-page) */
+.courseImg {
+    width: 100%;
+}
+
+.courseViewMore {
+    color: #051b35;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.courseViewMore:hover {
+    text-decoration: none;
+}
+
+/* Courses Styles (home-page) */
+
+/* Summary Styles (home-page) */
+.summaryBanner {
+    background-image: url("../images/summary.jpg");
+    min-height: 400px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.summaryBannerOverlay {
+    position: absolute;
+    min-height: 400px;
+    width: 100%;
+    background: rgba(27, 31, 92, 0.7);
+}
+
+.countNumber {
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+}
+
+.countTitle {
+    color: #ffd900;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 600;
+    font-size: 22px;
+}
+
+.countSection {
+    margin-top: 20%;
+}
+
+.cardTitle {
+    color: #000000;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.cardSubTitle {
+    color: #000000;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.workCard {
+    margin-top: 25%;
+    padding: 10px 10px 10px 10px;
+    border-radius: 3px;
+}
+
+/* summary-3.jsx */
+.iconBullent {
+    color: #051b35;
+    font-size: 16px;
+}
+
+.iconProject {
+    color: #ffffff;
+    font-size: 40px;
+}
+
+/* Summary Styles (home-page) */
+
+/* Recent Projects Styles (home-page) */
+.projectCard {
+    background: #ffffff;
+    width: 22em;
+    border-radius: 0.6em;
+    margin: 1em;
+    cursor: pointer;
+    box-shadow: 0 13px 25px -5px;
+    transition: all ease 200ms;
+}
+
+.projectCard:hover {
+    transform: scale(1.03);
+    box-shadow: 0 13px 30px -5px;
+}
+
+/* Recent Projects Styles (home-page) */
+/* Video Styles (home-page) */
+.videoCard {
+    background-color: #051b35;
+    border-radius: 5px;
+    margin: 20px auto;
+    padding: 8rem 3rem 8rem 3rem;
+    box-shadow: 0 13px 10px -5px;
+}
+
+.videText {
+    margin-top: 2%;
+}
+
+.iconProject {
+    color: #ffffff;
+    font-size: 40px;
+    text-align: center;
+}
+
+.videoIconProject {
+    color: #ffffff;
+    font-size: 40px;
+    text-align: center;
+    padding-left: 250px;
+}
+
+/* Video Styles (home-page) */
+
+/* Client Review Styles (home-page) */
+.siderBack {
+    background-color: #051b35;
+    min-height: 400px;
+}
+
+.reviewMainTitle {
+    color: #ffffff;
+    margin-top: 5rem;
+    margin-bottom: 3rem;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 28px;
+}
+
+.reviewbottom {
+    background: #ffffff;
+    height: 3px;
+    width: 100px;
+    margin: -1.9rem auto 0;
+    margin-bottom: 3rem;
+}
+
+.circleImg {
+    margin: 0 auto;
+    width: 100px;
+    height: 100px;
+    border: 1px solid #051b35;
+    border-radius: 50%;
+}
+
+.reviewName {
+    color: #ffffff;
+    margin-top: 1rem;
+    font-family: 'Raleway', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.reviewDescription {
+    color: #ffffff;
+    margin-top: 1rem;
+    font-family: 'Raleway', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+
+}
+
+/* Client Review Styles (home-page) */
+
+/* About Me Styles (home-page) */
+.aboutMeImage {
+    width: 550px;
+    height: 550px;
+    background-color: #051b35;
+    border-radius: 50%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    float: right;
+}
+
+.aboutImg {
+    height: 100%;
+    margin-top: 210px;
+    border-radius: 50%;
+}
+
+.aboutMeBody {
+    width: 100%;
+    height: 100%;
+    padding-left: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 10rem;
+}
+
+.aboutMeTitle {
+    color: #051b35;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+}
+
+.aboutMeDetails {
+    color: #051b35;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 600;
+    font-size: 28px;
+}
+
+/* About Me Styles (home-page) */
+/* Footer Styles (home-page) */
+.footerSection {
+    margin-top: 5rem;
+    box-shadow: 0 0 8px 0;
+    background-color: #051b35;
+}
+
+.footerName {
+    color: #ffffff;
+    margin-top: 1rem;
+    font-family: 'Raleway', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.social-container {
+    margin-top: 30px;
+}
+
+a.social {
+    margin: 0 1rem;
+    transition: transform 250ms;
+    display: inline-block;
+}
+
+a.social:hover {
+    transform: translateY(-3px);
+}
+
+a.facebook {
+    color: #ffffff;
+}
+
+a.youtube {
+    color: #ffffff;
+}
+
+a.twitter {
+    color: #ffffff;
+}
+
+.footerDescription {
+    color: #e9e8e8;
+    margin-top: 1rem;
+    font-family: 'Raleway', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+
+}
+
+.footerLink {
+    text-decoration: none;
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.footerLink:hover {
+    text-decoration: none;
+    color: #ffd900;
+}
+
+.copyrightSection {
+    padding: 20px 20px 20px 20px;
+    background-color: #002c61;
+}
+
+.copyrightlink {
+    text-decoration: none;
+    color: #ffffff;
+    font-family: 'Raleway', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.copyrightlink:hover {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+/* Footer Styles (home-page) */
+
+/* page top styles --pages */
+.topFixedPage {
+    background-image: url("../images/page.png");
+    min-height: 250px;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.topPageOverlay {
+    position: absolute;
+    min-height: 250px;
+    width: 100%;
+    background: rgba(19, 1, 102, 0.7);
+}
+
+.topContentPage {
+    margin-top: 8em;
+}
+
+.topPageTitle {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #ffee00;
+    font-size: 40px;
+}
+
+/* page top styles --pages */
+

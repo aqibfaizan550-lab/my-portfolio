@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Days Remaining Calculator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background-color: #f4f4f9;
+      margin: 0;
+    }
+    .card {
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      width: 320px;
+    }
+    input, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 12px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    #result {
+      margin-top: 18px;
+      font-weight: bold;
+      font-size: 1.1em;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h2>Days Remaining Calculator</h2>
+  <label for="userDate">Select Date:</label>
+  <input type="date" id="userDate">
+  <button onclick="calculateDays()">Check Days</button>
+
+  <p id="result"></p>
+</div>
+
+<script>
+function calculateDays() {
+  const inputDateValue = document.getElementById('userDate').value;
+  const resultElement = document.getElementById('result');
+
+  if (!inputDateValue) {
+    resultElement.style.color = 'red';
+    resultElement.innerText = "Please select a date first!";
+    return;
+  }
+
+  const targetDate = new Date(inputDateValue);
+  targetDate.setHours(0, 0, 0, 0);
+
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+
+  const diffInTime = targetDate.getTime() - today.getTime();
+
+  const diffInDays = Math.ceil(diffInTime / (1000 * 3600 * 24));
+
+  if (diffInDays > 0) {
+    resultElement.style.color = 'green';
+    resultElement.innerText = `There are ${diffInDays} days remaining until your selected date.`;
+  } else if (diffInDays === 0) {
+    resultElement.style.color = 'blue';
+    resultElement.innerText = "This date is today!";
+  } else {
+    resultElement.style.color = 'orange';
+    resultElement.innerText = `This date passed ${Math.abs(diffInDays)} days ago.`;
+  }
+}
+</script>
+
+</body>
+</html>

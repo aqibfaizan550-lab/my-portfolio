@@ -1,0 +1,26 @@
+@use 'custom';
+
+//component
+
+@use 'component/animation';
+@use 'component/button';
+@use 'component/mixins';
+@use 'component/typography';
+
+
+//sections
+
+@use 'section/award';
+@use 'section/companies';
+@use 'section/faq';
+@use 'section/feutures';
+@use 'section/footer';
+@use 'section/hero';
+@use 'section/jackpot';
+@use 'section/navbar';
+@use 'section/services';
+@use 'section/slider';
+
+//import
+
+@import "../node_modules/bootstrap/scss/bootstrap.scss";

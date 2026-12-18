@@ -1,0 +1,19 @@
+$primary-yellow: #FFC107;
+$background : #daac00;
+$secondary-teal: #bbeef1;
+$dark-bg: #222222;
+$text-dark: #333333;
+$white: #ffffff;
+$font-main: 'Poppins', sans-serif;
+
+.bg-n{
+  background-color: $background !important;
+}
+.bg{
+    background-color: $primary-yellow !important;
+}
+.hover-link{
+  &:hover{
+    text-decoration: underline;
+  }
+}

@@ -1,0 +1,17 @@
+.navbar {
+  &.navbar-dark {
+    .container {
+      .search-wrapper {
+        .search-input {
+          color: white;
+          background: transparent;
+          border: none; 
+          &::placeholder {
+            color: white; 
+            opacity: 1; 
+          }
+        }
+      }
+    }
+  }
+}

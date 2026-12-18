@@ -1,0 +1,49 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: lightblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    background-color: white;
+    width: 250px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    text-align: center;
+    border: none;
+
+}
+
+.month{
+    background-color: red;
+    height: 60px;
+    font-size: 2rem;
+    font-weight: bold;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.weekday{
+    margin-top: 10px;
+}
+.day{
+    font-size: 5rem;
+    font-weight: bold;
+    color: black;
+    margin: 10px 0;    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 1;
+}
+
+.year{
+    margin-top: 10px;
+}

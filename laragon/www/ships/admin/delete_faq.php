@@ -1,0 +1,2 @@
+﻿<?php include "guard.php"; ?>
+<?php include '../dbc.php';  if(isset($_GET['id'])){     $id = intval($_GET['id']);           $query = "DELETE FROM faqs WHERE id = $id";          if(mysqli_query($connection, $query)){         header("Location: manage_faqs.php?msg=deleted");         exit();     } else {         echo "Error: " . mysqli_error($connection);     } } else {     header("Location: manage_faqs.php");     exit(); } ?>

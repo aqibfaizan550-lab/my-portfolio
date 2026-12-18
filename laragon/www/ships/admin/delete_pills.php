@@ -1,0 +1,2 @@
+﻿<?php include "guard.php"; ?>
+<?php require_once '../dbc.php';  if(isset($_GET['id'])){     $id = mysqli_real_escape_string($connection, $_GET['id']);          $query = "DELETE FROM feature_items WHERE id='$id'";          if(mysqli_query($connection, $query)){         header("Location: feature_settings.php?msg=deleted");     } else {         echo "Error: " . mysqli_error($connection);     } } else {     header("Location: feature_settings.php"); } ?>

@@ -1,0 +1,140 @@
+# Next.js Full-Stack E-commerce — Lesson 1
+## Topic: MongoDB Installation aur Connection
+
+### 1. Lesson ka maqsad
+
+Is lesson mein humne MongoDB install kiya aur verify kiya ke database server se connection ho raha hai ya nahi.
+
+Hamare project mein:
+- Frontend: Next.js + React
+- Backend: Next.js API routes
+- Database: MongoDB
+- Database connection: Mongoose (aage seekhenge)
+
+### 2. MongoDB kya hai?
+
+MongoDB ek NoSQL database hai. Ismein data documents ki form mein store hota hai, jo JSON jaisi structure rakhte hain.
+
+Example product document:
+
+```javascript
+{
+  name: "Laptop",
+  price: 85000,
+  category: "Electronics"
+}
+```
+
+Ye hamare e-commerce store mein products, users aur orders ka data save karne ke kaam aayega.
+
+### 3. MongoDB ki important files
+
+**`mongod.exe`**
+- MongoDB database server chalata hai.
+- Database ko requests receive aur process karne deta hai.
+
+**`mongosh.exe`**
+- MongoDB Shell hai.
+- Commands likhne aur database se interact karne ke liye use hota hai.
+
+Dono alag cheezein hain. Sirf `mongosh.exe` hone se database server install nahi hota.
+
+### 4. MongoDB Shell kahan se download hoti hai?
+
+Official MongoDB Shell download page:
+
+https://www.mongodb.com/try/download/shell
+
+Windows ke liye suitable package download karke extract kiya ja sakta hai. Hamare setup mein `mongosh.exe` ko Windows Search se locate kiya aur uske folder mein Command Prompt open kiya.
+
+### 5. MongoDB Server install karna
+
+Official MongoDB Community Server page:
+
+https://www.mongodb.com/try/download/community
+
+Windows x64 aur MSI package select karke installer run kiya.
+
+Installation ke waqt:
+1. License accept kiya.
+2. Complete installation select ki.
+3. MongoDB ko Windows Service ke taur par install karne ka option available ho to checked rakha.
+4. Installation complete ki.
+
+### 6. MongoDB se connect kaise karte hain?
+
+MongoDB Shell ke folder mein Command Prompt open karke command chalayi:
+
+```bash
+mongosh "mongodb://127.0.0.1:27017"
+```
+
+**Command ka matlab:**
+- `mongosh`: MongoDB Shell open karta hai.
+- `127.0.0.1`: Apna local computer.
+- `27017`: MongoDB ka default port.
+- `mongodb://`: MongoDB connection string ka format.
+
+Agar `mongosh is not recognized` aaye, to iska matlab Windows ko command ka path nahi mil raha. Shell ke actual folder mein CMD open karke ye command chalayi ja sakti hai:
+
+```bash
+mongosh.exe "mongodb://127.0.0.1:27017"
+```
+
+### 7. `test>` ka kya matlab hai?
+
+Connection successful hone par Shell mein aisa prompt nazar aa sakta hai:
+
+```text
+test>
+```
+
+`test` current database ka naam hai. MongoDB mein database ka naam prompt mein dikhna, apne aap mein, data save hone ka proof nahi hota.
+
+### 8. Connection test karna
+
+Shell ke `test>` prompt par ye command chalate hain:
+
+```javascript
+db.runCommand({ ping: 1 })
+```
+
+Expected result:
+
+```javascript
+{ ok: 1 }
+```
+
+`ok: 1` ka matlab command successfully execute hui aur MongoDB server respond kar raha hai.
+
+### 9. Important terms
+
+| Term | Meaning |
+|---|---|
+| MongoDB | Database system |
+| MongoDB Server | Database requests handle karta hai |
+| MongoDB Shell | Commands se database use karne ka tool |
+| Localhost / 127.0.0.1 | Apna computer |
+| Port 27017 | MongoDB ka default port |
+| Database | Related data ka collection |
+| Document | MongoDB mein data ki record-like structure |
+
+### 10. Lesson 1 revision questions
+
+1. MongoDB kya hai?
+2. `mongod.exe` aur `mongosh.exe` mein kya difference hai?
+3. `127.0.0.1` ka kya matlab hai?
+4. MongoDB ka default port kya hai?
+5. `test>` prompt kya show karta hai?
+6. `db.runCommand({ ping: 1 })` kis liye use hota hai?
+7. Successful ping result mein `ok: 1` ka kya matlab hai?
+
+### Lesson 1 ka result
+
+- MongoDB Community Server install kiya.
+- `mongosh.exe` locate ki.
+- Local MongoDB server se connect kiya.
+- `test>` prompt dekha.
+- Ping command se connection verify karna seekha.
+
+**Next.js E-commerce Course: 50 Lessons — Lesson 1**

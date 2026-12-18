@@ -1,0 +1,93 @@
+$brand-yellow: #FFC107;
+$overlay-color: rgba(220, 180, 20, 0.7); 
+
+.about-section {
+  padding: 80px 0;
+
+  $brand-yellow: #FFC107;
+
+.video-box-container {
+  position: relative;
+  max-width: 500px;
+  margin: 0 auto;
+
+  // Bottom-Right Yellow Box
+  .yellow-box-right {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    background-color: $brand-yellow;
+    bottom: -25px; 
+    right: -25px;  
+    z-index: 0;
+  }
+
+  .video-thumbnail {
+    position: relative;
+    z-index: 1;
+    overflow: hidden; // Taaki overlay corners se bahar na nikle
+    
+    img {
+      width: 100%;
+      display: block;
+    }
+
+    // --- YE HAI OVERLAY KA CODE ---
+    .image-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(255, 193, 7, 0.4); // Peela rang 40% transparency ke saath
+      z-index: 2; // Image ke upar
+      pointer-events: none; // Taaki click button par hi jaye
+    }
+  }
+
+  .play-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3; // Sabse upar (Overlay ke bhi upar)
+
+    .play-btn {
+      width: 65px;
+      height: 65px;
+      background: white;
+      color: $brand-yellow;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      font-size: 20px;
+      text-decoration: none;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      animation: pulse-border 2s infinite;
+    }
+  }
+}
+  // Text Styling
+  .section-title {
+    font-weight: 700;
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 20px;
+  }
+
+  .section-desc {
+    color: #666;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+  }
+
+  .custom-btn {
+    background-color: $brand-yellow;
+    color: white;
+    padding: 12px 30px;
+    font-weight: 600;
+    border: none;
+    border-radius: 5px;
+  }
+}

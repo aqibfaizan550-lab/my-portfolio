@@ -1,0 +1,40 @@
+
+@use '../custom';
+@use '../component/mixins';
+
+
+.companies{
+  &__logobox{
+    width: 100%;
+    height: 3rem;
+    margin-bottom: 2rem;
+    padding: .5rem;
+    text-align: center;
+    img{
+      height: 100%;
+      &:hover{
+       filter: grayscale(120);
+      }
+    }
+  }
+}
+
+.heading-line::before{
+  content: "";
+  width: 12rem;
+  height: 0.1rem;
+  display: block;
+  margin: 0 auto;
+  background-color: custom.$primary;;
+}
+
+.heading-line::after{
+  content: "";
+  width: 2rem;
+  height: 0.4rem;
+  padding-top: 0.5rem;
+  display: block;
+  margin: 0 auto;
+  margin-bottom: 1rem;
+  background-color: custom.$primary;;
+}

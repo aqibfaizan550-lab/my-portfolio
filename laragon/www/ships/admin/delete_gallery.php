@@ -1,0 +1,2 @@
+﻿<?php include "guard.php"; ?>
+<?php require_once '../dbc.php';  if(isset($_GET['id'])){     $id = $_GET['id'];     $res = mysqli_query($connection, "SELECT image_name FROM gallery WHERE id='$id'");     $row = mysqli_fetch_assoc($res);          if($row){         unlink("../assets/images/gallery/".$row['image_name']);          mysqli_query($connection, "DELETE FROM gallery WHERE id='$id'");      }     header("Location: gallery_settings.php?msg=deleted"); } ?>

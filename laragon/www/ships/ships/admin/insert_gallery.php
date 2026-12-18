@@ -1,0 +1,2 @@
+﻿<?php include "guard.php"; ?>
+<?php require_once '../dbc.php';  if(isset($_POST['upload_btn'])){     $img = time().'_'.$_FILES['gallery_img']['name'];     $target = "../assets/images/gallery/".$img;          if(move_uploaded_file($_FILES['gallery_img']['tmp_name'], $target)){         mysqli_query($connection, "INSERT INTO gallery (image_name) VALUES ('$img')");         header("Location: gallery_settings.php?msg=added");     } else {         echo "Failed to upload image.";     } } ?>

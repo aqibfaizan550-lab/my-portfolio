@@ -1,0 +1,19 @@
+doctype html
+html
+    head
+        title BlogExpress
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    body
+        h1 All Blog Posts
+        each post in blogs
+            article
+                h2= post.title
+                p= post.content
+                p
+                    strong Author:
+                    = post.author
+                p
+                    strong Date:
+                    = post.date
+                a(href="/blog/" + post.slug) Read More

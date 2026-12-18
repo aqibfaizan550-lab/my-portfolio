@@ -1,0 +1,88 @@
+#page-wrap{
+   
+    width: 960px;
+    margin: 0 auto;
+}
+#header{
+   background-image: url('../images/HEADER.jpg');
+    height: 100px;
+
+}
+.logo{
+    
+    width: 192px;
+    float: left;
+}
+.top-nav{
+    
+    width: 762px;
+    float: right;
+    text-align: right;
+}
+.top-nav ul{
+    margin-top: 10px;
+    margin-right: 10px;
+}
+.top-nav ul li{
+    display: inline;
+    color: white;
+}
+.top-nav ul li a{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    text-decoration: none;
+}
+.top-nav ul a:hover {
+    color: black;
+}
+#navbar{
+    background-color: black;
+    height: 30px;
+    margin-bottom: 10px;
+}
+#main-content{
+   
+    margin-bottom: 10px;
+
+}
+#left-content{
+    border: 1px solid #207ce5;
+    width: 184px;
+    float: left;
+    margin-left: 5px;
+}
+.left-nav{}
+.left-nav ul{
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.left-nav ul li{
+    margin-bottom: 20px;
+}
+.left-nav ul li a{
+    
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #207ce5;
+    text-decoration: none;
+    
+}
+.left-nav ul li a:hover{
+    color: black;
+    text-decoration: underline;
+}
+#right-content{
+  border: 1px solid #207ce5;
+    width: 753px;
+    float: right;
+    margin-right: 5px;
+}
+#footer{
+    background-image: url('../images/FOOTER.jpg');
+    height: 20px;
+    color: white;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 10px;
+}
